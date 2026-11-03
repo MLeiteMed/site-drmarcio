@@ -37,7 +37,7 @@ PAGINAS = {
         "description": "Tilt teste (teste de inclinação) em Colatina-ES para investigar desmaios e tonturas ao ficar em pé. Veja como é feito, o preparo e agende pelo WhatsApp.",
         "h1": "Tilt teste em Colatina",
         "aka": ["Teste de inclinação", "Tilt table test"],
-        "lead": "O tilt teste, ou teste de inclinação, investiga desmaios e tonturas que aparecem ao ficar em pé. Em Colatina-ES, o exame é feito no mesmo endereço do meu consultório, com monitorização contínua da pressão arterial e do ritmo cardíaco e médico presente durante todo o exame.",
+        "lead": "O tilt teste, ou teste de inclinação, está indicado na investigação de desmaios. O exame é realizado com monitorização contínua do ritmo cardíaco e da pressão arterial com médico presente durante todo o exame.",
         "o_que_e": [
             "Quando ficamos em pé, o organismo precisa ajustar rapidamente a pressão arterial e a frequência cardíaca. Em algumas pessoas esse ajuste falha, e surgem tontura, visão escurecida ou desmaio. O tilt teste reproduz essa mudança de posição de forma controlada para registrar o que acontece com o coração e a pressão no momento dos sintomas.",
             "Ele ajuda a diagnosticar a síncope vasovagal (o desmaio reflexo, o tipo mais comum), a hipotensão ortostática (queda da pressão ao levantar) e a síndrome postural ortostática taquicardizante (POTS).",
@@ -68,6 +68,13 @@ PAGINAS = {
             ("Por que preciso ir com acompanhante?", "Depois do exame pode haver cansaço ou tontura passageira. Por segurança, o ideal é não voltar dirigindo sozinho."),
         ],
         "relacionados": ["holter", "mapa-24-horas", "ecocardiograma", "teste-ergometrico"],
+        "imagem": {
+            "src": "/images/tilt-teste-ilustrativo-960.webp",
+            "alt": "Ilustração de paciente na maca inclinada durante o tilt teste, com monitorização da pressão e do ritmo cardíaco",
+            "largura": 960,
+            "altura": 536,
+            "legenda": "Imagem ilustrativa gerada por inteligência artificial, para fins educativos. Não retrata o local de atendimento nem pacientes reais.",
+        },
     },
     "teste-ergometrico": {
         "secao": "exames",
@@ -155,7 +162,7 @@ PAGINAS = {
             ("A ergoespirometria serve para atletas?", "Sim. É o exame de referência para medir o VO₂ máximo e definir zonas de frequência cardíaca para corrida, ciclismo, triathlon e outros esportes."),
             ("A máscara atrapalha a respiração?", "Não. Ela apenas coleta o ar que você respira para análise. Nos primeiros minutos pode parecer estranha, mas a maioria das pessoas se adapta rapidamente."),
         ],
-        "relacionados": ["teste-ergometrico", "cardiologia-do-exercicio", "ecocardiograma", "holter"],
+        "relacionados": ["teste-ergometrico", "cardiologia-do-exercicio", "reabilitacao-inpulse", "ecocardiograma"],
     },
     "mapa-24-horas": {
         "secao": "exames",
@@ -280,6 +287,90 @@ PAGINAS = {
         ],
         "relacionados": ["teste-ergometrico", "holter", "mapa-24-horas", "risco-cirurgico"],
     },
+    "eletrocardiograma": {
+        "secao": "exames",
+        "tipo": "MedicalTest",
+        "nome": "Eletrocardiograma",
+        "resumo": "Exame rápido e indolor da atividade elétrica do coração.",
+        "title": "Eletrocardiograma (ECG) em Colatina-ES | Dr. Marcio Leite",
+        "description": "Eletrocardiograma (ECG) em Colatina-ES: exame rápido e indolor do ritmo do coração, para check-up, risco cirúrgico e sintomas. Sem jejum. Agende pelo WhatsApp.",
+        "h1": "Eletrocardiograma em Colatina",
+        "aka": ["ECG", "Eletrocardiograma de repouso", "Eletro"],
+        "lead": "O eletrocardiograma (ECG) registra a atividade elétrica do coração em repouso. É rápido, indolor e não precisa de jejum. No meu consultório, em Colatina-ES, o ECG é feito durante a própria consulta, e eu interpreto o traçado na hora, junto com a sua avaliação.",
+        "o_que_e": [
+            "Eletrodos colocados no peito, nos punhos e nos tornozelos captam os sinais elétricos do coração. O traçado mostra o ritmo, a frequência e possíveis sinais de sobrecarga das cavidades, de falta de oxigênio no músculo (isquemia) ou de um infarto antigo.",
+            "Também identifica muitas arritmias, bloqueios na condução elétrica e alterações que podem estar ligadas a medicamentos ou a alterações de sais minerais no sangue.",
+        ],
+        "indicacoes": [
+            "Check-up cardiológico",
+            "Avaliação de risco cirúrgico",
+            "Investigação de palpitações, dor no peito, falta de ar, tontura ou desmaio",
+            "Avaliação antes de iniciar atividade física ou esporte",
+            "Acompanhamento de hipertensão, doença cardíaca e do efeito de alguns medicamentos",
+        ],
+        "como": [
+            "Você fica deitado por alguns minutos enquanto o aparelho registra o traçado. Não há dor nem choque: os eletrodos apenas captam os sinais que o próprio coração produz.",
+        ],
+        "preparo_titulo": "Preparo",
+        "preparo": [
+            "Não precisa de jejum.",
+            "Evitar cremes ou óleos na pele do tórax no dia.",
+            "Prefira roupa de duas peças, para facilitar a colocação dos eletrodos.",
+            "Trazer eletrocardiogramas anteriores, se tiver, para comparação.",
+        ],
+        "nota_medico": [
+            "O eletrocardiograma é simples, mas muito informativo quando é interpretado junto com a sua história. Comparar com traçados antigos ajuda bastante, por isso vale guardar e trazer os exames anteriores.",
+            "Um ECG normal em repouso não afasta todas as doenças do coração. Quando os sintomas aparecem só em alguns momentos ou durante o esforço, podem ser indicados outros exames, como o <a href=\"/exames/holter\">Holter</a> ou o <a href=\"/exames/teste-ergometrico\">teste ergométrico</a>, sempre caso a caso.",
+        ],
+        "faq": [
+            ("Eletrocardiograma precisa de jejum?", "Não. O ECG não precisa de nenhum preparo especial."),
+            ("Quanto tempo demora o eletrocardiograma?", "O registro em si leva poucos minutos. O tempo maior é o da colocação e da retirada dos eletrodos."),
+            ("Eletrocardiograma normal significa que o coração está bem?", "É um bom sinal, mas o ECG mostra o coração só naquele momento e em repouso. A avaliação completa considera também seus sintomas, fatores de risco e, quando indicado, outros exames."),
+        ],
+        "relacionados": ["holter", "teste-ergometrico", "ecocardiograma", "risco-cirurgico"],
+    },
+    "espirometria": {
+        "secao": "exames",
+        "tipo": "MedicalTest",
+        "nome": "Espirometria",
+        "resumo": "Prova de função pulmonar para falta de ar, asma e DPOC.",
+        "title": "Espirometria em Colatina-ES | Dr. Marcio Leite Rodrigues",
+        "description": "Espirometria (prova de função pulmonar) em Colatina-ES: avalia os pulmões antes e depois do broncodilatador, para falta de ar, asma e DPOC. Agende pelo WhatsApp.",
+        "h1": "Espirometria em Colatina",
+        "aka": ["Prova de função pulmonar", "Exame do sopro"],
+        "lead": "A espirometria mede quanto ar os pulmões conseguem soprar e com que velocidade, antes e depois de um broncodilatador. Em Colatina-ES, o exame é feito no mesmo endereço do meu consultório.",
+        "o_que_e": [
+            "É o principal exame para diagnosticar e acompanhar a asma e a DPOC (doença pulmonar obstrutiva crônica). Também ajuda a investigar tosse crônica e falta de ar e a avaliar o risco respiratório antes de cirurgias.",
+            "Comparar o resultado antes e depois do broncodilatador mostra se a obstrução das vias aéreas melhora com o remédio, uma informação importante para o diagnóstico e o tratamento.",
+        ],
+        "indicacoes": [
+            "Falta de ar ou cansaço sem causa definida",
+            "Diagnóstico e acompanhamento de asma e DPOC",
+            "Tosse crônica",
+            "Avaliação pré-operatória, quando indicada",
+            "Acompanhamento de fumantes e ex-fumantes",
+        ],
+        "como": [
+            "Sentado, você enche o pulmão e sopra com força em um bocal ligado ao espirômetro, repetindo algumas vezes para garantir um resultado confiável.",
+            "Depois, inala um broncodilatador e repete o teste após alguns minutos para comparar.",
+        ],
+        "preparo_titulo": "Preparo",
+        "preparo": [
+            "Evitar refeição pesada, café e cigarro nas horas anteriores.",
+            "Bombinhas e medicações inalatórias: siga a orientação do médico que solicitou o exame sobre suspender ou não.",
+            "Vir com roupa confortável, que não aperte o tórax e o abdome.",
+        ],
+        "nota_medico": [
+            "Como cardiologista, peço a espirometria principalmente quando a falta de ar não se explica pelo coração. Coração e pulmão trabalham juntos, e muitas pessoas têm um pouco de cada causa.",
+            "Quando é preciso entender o limite durante o esforço, a <a href=\"/exames/ergoespirometria\">ergoespirometria</a> complementa a espirometria, porque avalia coração e pulmões ao mesmo tempo, em movimento.",
+        ],
+        "faq": [
+            ("Preciso parar a bombinha antes da espirometria?", "Depende do objetivo do exame. Siga a orientação do médico que pediu o exame e confirme com a equipe no agendamento."),
+            ("A espirometria é cansativa?", "Exige sopros fortes e repetidos, o que pode causar um leve cansaço ou tontura passageira. Você pode descansar entre as tentativas."),
+            ("Qual a diferença entre espirometria e ergoespirometria?", "A espirometria avalia os pulmões em repouso, com sopros em um bocal. A ergoespirometria é feita na esteira e avalia coração, pulmões e músculos juntos durante o esforço."),
+        ],
+        "relacionados": ["ergoespirometria", "ecocardiograma", "risco-cirurgico", "eletrocardiograma"],
+    },
     "risco-cirurgico": {
         "secao": "consultas",
         "tipo": "MedicalProcedure",
@@ -364,7 +455,16 @@ PAGINAS = {
             ("Quem tem doença cardíaca pode fazer exercício?", "Na grande maioria dos casos, sim, e deve. O exercício precisa ser prescrito de forma individual, com intensidade adequada e, quando indicado, supervisionado."),
             ("Qual exame mostra as minhas zonas de treino?", "A ergoespirometria é o exame de referência, porque mede o VO₂ máximo e os limiares ventilatórios. Em alguns casos, o teste ergométrico já é suficiente."),
         ],
-        "relacionados": ["ergoespirometria", "teste-ergometrico", "ecocardiograma", "holter"],
+        "relacionados": ["ergoespirometria", "teste-ergometrico", "reabilitacao-inpulse", "ecocardiograma"],
+    },
+}
+
+# Cartões de "Veja também" que levam para fora do site
+LINKS_EXTERNOS = {
+    "reabilitacao-inpulse": {
+        "nome": "Reabilitação Cardíaca ↗",
+        "resumo": "Exercício supervisionado após infarto, cirurgia e insuficiência cardíaca, na InPulse.",
+        "url": "https://www.inpulsecolatina.com.br/programas/reabilitacao-cardiovascular/",
     },
 }
 
@@ -387,6 +487,16 @@ def lista(itens, classe="check-list"):
 
 def paragrafos(itens):
     return "".join(f"<p>{p}</p>" for p in itens)
+
+
+def figura(img):
+    if not img:
+        return ""
+    return f"""
+              <figure class="content-figure">
+                <img src="{img['src']}" alt="{img['alt']}" width="{img['largura']}" height="{img['altura']}" loading="lazy" decoding="async">
+                <figcaption>{img['legenda']}</figcaption>
+              </figure>"""
 
 
 def texto_puro(html):
@@ -446,6 +556,20 @@ def schema(slug, p):
     )
 
 
+def cartao_relacionado(chave):
+    if chave in LINKS_EXTERNOS:
+        d = LINKS_EXTERNOS[chave]
+        href = f'href="{d['url']}" target="_blank" rel="noopener"'
+    else:
+        d = PAGINAS[chave]
+        href = f'href="{url_pagina(chave)}"'
+    return f"""
+          <a class="related-card" {href}>
+            <h3>{d['nome']}</h3>
+            <p>{d['resumo']}</p>
+          </a>"""
+
+
 def pagina(slug, p):
     url = SITE + url_pagina(slug)
     secao_nome = "Exames" if p["secao"] == "exames" else "Consultas"
@@ -467,18 +591,12 @@ def pagina(slug, p):
         for q, a in p["faq"]
     )
 
-    relacionados = "".join(
-        f"""
-          <a class="related-card" href="{url_pagina(r)}">
-            <h3>{PAGINAS[r]['nome']}</h3>
-            <p>{PAGINAS[r]['resumo']}</p>
-          </a>"""
-        for r in p["relacionados"]
-    )
+    relacionados = "".join(cartao_relacionado(r) for r in p["relacionados"])
 
     exames_footer = "".join(
         f'<li><a href="{url_pagina(s)}">{d["nome"]}</a></li>' for s, d in PAGINAS.items()
     )
+    exames_footer += f'<li><a href="{LINKS_EXTERNOS["reabilitacao-inpulse"]["url"]}" target="_blank" rel="noopener">Reabilitação Cardíaca (InPulse) ↗</a></li>'
 
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -618,7 +736,7 @@ def pagina(slug, p):
 
             <section class="content-section">
               <h2>Como é feito</h2>
-              {paragrafos(p['como'])}
+              {paragrafos(p['como'])}{figura(p.get('imagem'))}
             </section>
 
             <section class="content-section">
