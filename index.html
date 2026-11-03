@@ -22,20 +22,25 @@
   <meta name="keywords" content="Dr Marcio Leite Rodrigues, Dr Marcio Leite, cardiologista Colatina, RQE 6134, CRM ES 7917, onde fazer ecocardiograma colatina, ecodopplercardiograma colatina, onde fazer mapa colatina, onde fazer holter colatina, eletrocardiograma colatina, ecg colatina, teste ergometrico colatina, tilt teste colatina, ergoespirometria colatina, exame do coração colatina, cardiologia Colatina ES, consulta cardiologista Colatina">
   <meta name="author" content="Dr. Marcio Leite Rodrigues">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://drmarcioleite.com.br/">
+  <link rel="canonical" href="https://www.drmarcioleite.com.br/">
 
   <!-- Metatags Open Graph / Compartilhamento WhatsApp e Redes -->
   <meta property="og:locale" content="pt_BR">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Dr. Marcio Leite Rodrigues | Médico Cardiologista em Colatina - ES">
   <meta property="og:description" content="Cuidado individualizado para a saúde do seu coração. Consulta cardiológica humanizada, prevenção e acompanhamento clínico com o Dr. Marcio Leite Rodrigues (CRM-ES 7917 | RQE 6134).">
-  <meta property="og:url" content="https://drmarcioleite.com.br/">
+  <meta property="og:url" content="https://www.drmarcioleite.com.br/">
   <meta property="og:site_name" content="Dr. Marcio Leite Rodrigues - Cardiologia">
+  <meta property="og:image" content="https://www.drmarcioleite.com.br/images/og-dr-marcio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dr. Marcio Leite Rodrigues, médico cardiologista em Colatina - ES">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Dr. Marcio Leite Rodrigues | Médico Cardiologista em Colatina - ES">
   <meta name="twitter:description" content="Consulta cardiológica particular, check-up preventivo e diagnóstico de precisão em Colatina/ES.">
+  <meta name="twitter:image" content="https://www.drmarcioleite.com.br/images/og-dr-marcio.jpg">
 
   <!-- Fontes do Google: Plus Jakarta Sans & Inter (Preconnect para carregamento ultrarrápido) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +48,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
   <!-- Favicon Oficial -->
-  <link rel="icon" type="image/jpeg" href="images/simbolo-oficial-dr-marcio.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Pré-carregamento da foto principal (LCP) -->
+  <link rel="preload" as="image" href="images/dr-marcio.webp" type="image/webp" fetchpriority="high">
 
   <!-- Estilos Customizados -->
   <link rel="stylesheet" href="css/style.css">
@@ -56,8 +66,8 @@
     "@context": "https://schema.org",
     "@type": "Physician",
     "name": "Dr. Marcio Leite Rodrigues",
-    "url": "https://drmarcioleite.com.br",
-    "image": "https://drmarcioleite.com.br/images/dr-marcio.jpg",
+    "url": "https://www.drmarcioleite.com.br/",
+    "image": "https://www.drmarcioleite.com.br/images/dr-marcio.jpg",
     "medicalSpecialty": "http://schema.org/Cardiovascular",
     "description": "Médico Cardiologista e Intensivista em Colatina - ES (CRM-ES 7917 | RQE 6134). Especialista em Cardiologia Clínica, Ergometria, Ergoespirometria, Teste de Inclinação (Tilt Test) e Reabilitação Cardíaca no Edifício WB Centro Médico e São Bernardo Apart Hospital.",
     "telephone": "+55-27-99831-0528",
@@ -132,8 +142,7 @@
       ]
     },
     "sameAs": [
-      "https://www.instagram.com/drmarcioleite.cardio/",
-      "https://drmarcioleite.com.br"
+      "https://www.instagram.com/drmarcioleite.cardio/"
     ],
     "availableService": [
       { "@type": "MedicalProcedure", "name": "Consulta Cardiológica Completa" },
@@ -291,7 +300,10 @@
       <!-- Marca Pessoal do Médico -->
       <a href="#inicio" class="brand" title="Dr. Marcio Leite Rodrigues - Cardiologia">
         <div class="brand-symbol">
-          <img src="images/simbolo-oficial-dr-marcio.jpg" alt="Dr. Marcio Leite Rodrigues" width="42" height="42">
+          <picture>
+            <source srcset="images/simbolo-96.webp" type="image/webp">
+            <img src="images/simbolo-96.png" alt="Dr. Marcio Leite Rodrigues" width="42" height="42">
+          </picture>
         </div>
         <div class="brand-text">
           <span class="brand-name">Dr. Marcio Leite Rodrigues</span>
@@ -338,7 +350,7 @@
             </div>
 
             <h1 class="hero-title">
-              Cuidado cardiológico de precisão, <span class="highlight">olhar individualizado</span> e dedicação à sua longevidade.
+              Cardiologista em Colatina: cuidado de precisão, <span class="highlight">olhar individualizado</span> e dedicação à sua longevidade.
             </h1>
 
             <p class="hero-description">
@@ -377,9 +389,12 @@
           <div class="hero-media-wrapper">
             <div class="hero-card-doctor">
               <div class="doctor-portrait-frame">
-                <!-- Se Dr. Marcio desejar colocar sua foto oficial, basta salvar o arquivo como images/dr-marcio.jpg -->
-                <img src="images/dr-marcio.jpg" alt="Dr. Marcio Leite Rodrigues - Médico Cardiologista" onerror="this.style.display='none';" onload="this.style.display='block'; const graphic = this.nextElementSibling; if(graphic) graphic.style.display='none';" style="display:none; width: 100%; height: 100%; object-fit: cover;">
-                <div class="doctor-avatar-graphic">
+                <!-- Foto oficial: images/dr-marcio.webp (com fallback JPG). Ao trocar a foto, regere as duas versões. -->
+                <picture>
+                  <source srcset="images/dr-marcio.webp" type="image/webp">
+                  <img src="images/dr-marcio-720.jpg" alt="Dr. Marcio Leite Rodrigues - Médico Cardiologista em Colatina" width="720" height="964" fetchpriority="high" decoding="async">
+                </picture>
+                <div class="doctor-avatar-graphic" style="display:none;">
                   <div class="graphic-icon-wrap">
                     <svg fill="none" viewBox="0 0 24 24" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
                   </div>
@@ -600,6 +615,7 @@
             <p class="service-description">
               Exame clínico meticuloso e emissão de laudo cardiológico para procedimentos cirúrgicos de pequeno, médio e grande porte, garantindo a sua máxima segurança antes, durante e após a cirurgia.
             </p>
+            <a href="/consultas/risco-cirurgico" class="service-more">Saiba mais sobre o risco cirúrgico</a>
             <div class="service-card-footer">
               <a href="https://wa.me/5527998310528?text=Ol%C3%A1!%20Preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20de%20Risco%20Cir%C3%BArgico%20com%20o%20Dr.%20Marcio." target="_blank" rel="noopener noreferrer" class="link-wa-consult">
                 Agendar Risco Cirúrgico →
@@ -616,6 +632,7 @@
             <p class="service-description">
               Ajuste fino de medicações, identificação de hipertensão oculta (com suporte de MAPA 24h) e combate ativo ao colesterol elevado com metas terapêuticas alinhadas às diretrizes mais atuais.
             </p>
+            <a href="/exames/mapa-24-horas" class="service-more">Saiba mais sobre a MAPA 24 horas</a>
             <div class="service-card-footer">
               <a href="https://wa.me/5527998310528?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20acompanhamento%20de%20Press%C3%A3o%20ou%20Colesterol." target="_blank" rel="noopener noreferrer" class="link-wa-consult">
                 Agendar Consulta de Controle →
@@ -632,6 +649,7 @@
             <p class="service-description">
               Diagnóstico preciso de batimentos irregulares, palpitações, taquicardias, desmaios inexplicados (síncope) e quedas de pressão postural, com suporte de Holter e <strong>Tilt Teste</strong>.
             </p>
+            <a href="/exames/tilt-teste" class="service-more">Saiba mais sobre o Tilt Teste</a>
             <div class="service-card-footer">
               <a href="https://wa.me/5527998310528?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20investigar%20tonturas%2C%20desmaios%20ou%20palpita%C3%A7%C3%B5es%20com%20o%20Dr.%20Marcio." target="_blank" rel="noopener noreferrer" class="link-wa-consult">
                 Investigar Sintomas no WhatsApp →
@@ -648,6 +666,7 @@
             <p class="service-description">
               Investigação minuciosa de cardiopatias silenciosas antes da prática de atividades físicas (corrida, academia, esportes de impacto). Prescrição médica individualizada e segura de exercícios tanto para pessoas saudáveis e atletas quanto para cardiopatas.
             </p>
+            <a href="/consultas/cardiologia-do-exercicio" class="service-more">Saiba mais sobre a cardiologia do exercício</a>
             <div class="service-card-footer">
               <a href="https://wa.me/5527998310528?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20Cardiologia%20do%20Exerc%C3%ADcio%20e%20Prescri%C3%A7%C3%A3o%20Segura%20com%20o%20Dr.%20Marcio." target="_blank" rel="noopener noreferrer" class="link-wa-consult">
                 Agendar Avaliação do Exercício →
@@ -694,35 +713,35 @@
 
           <div class="exam-pills-grid">
             
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/tilt-teste">
               <h4 class="exam-pill-name">Tilt Teste (Teste de Inclinação)</h4>
               <p class="exam-pill-desc">Padrão-ouro para a investigação de desmaios inexplicados (síncopes), tonturas, hipotensão postural e síndrome vasovagal.</p>
-            </div>
+            </a>
 
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/ergoespirometria">
               <h4 class="exam-pill-name">Ergoespirometria (TCPE)</h4>
               <p class="exam-pill-desc">Padrão-ouro para avaliar resposta cardiopulmonar ao esforço e capacidade de oxigênio (VO2 máx).</p>
-            </div>
+            </a>
 
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/teste-ergometrico">
               <h4 class="exam-pill-name">Teste Ergométrico</h4>
               <p class="exam-pill-desc">Exame de esforço em esteira para rastreamento de isquemia coronariana e arritmias de esforço.</p>
-            </div>
+            </a>
 
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/ecocardiograma">
               <h4 class="exam-pill-name">Ecodopplercardiograma</h4>
               <p class="exam-pill-desc">Ultrassom do coração que avalia válvulas, espessura do músculo e função de bombeamento sanguíneo.</p>
-            </div>
+            </a>
 
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/holter">
               <h4 class="exam-pill-name">Holter 24 horas e 07 Dias</h4>
               <p class="exam-pill-desc">Gravação contínua dos batimentos para captar palpitações e arritmias intermitentes.</p>
-            </div>
+            </a>
 
-            <div class="exam-pill-card">
+            <a class="exam-pill-card" href="/exames/mapa-24-horas">
               <h4 class="exam-pill-name">M.A.P.A. 24 horas</h4>
               <p class="exam-pill-desc">Monitorização ambulatorial da pressão arterial durante as atividades do dia e o sono.</p>
-            </div>
+            </a>
 
             <div class="exam-pill-card">
               <h4 class="exam-pill-name">Eletrocardiograma (ECG)</h4>
@@ -824,15 +843,15 @@
             </button>
             <div class="faq-answer">
               <p>
-                Todos esses exames cardiológicos são realizados com o <strong>Dr. Marcio Leite Rodrigues em Colatina (CRM-ES 7917 | RQE 6134)</strong> no <strong>Edifício WB Centro Médico (2º Andar)</strong>, Rua Cassiano Castelo, 396, Centro (em estrutura integrada à InPulse):
-                <br>• <strong>Ecocardiograma e Ecodopplercardiograma em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>M.A.P.A. 24 horas em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>Holter 24 horas e 07 Dias em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>Eletrocardiograma (ECG) em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>Teste Ergométrico na esteira em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>Ergoespirometria (TCPE) em Colatina:</strong> com o Dr. Marcio Leite Rodrigues;
-                <br>• <strong>Tilt Teste (Teste de Inclinação) em Colatina:</strong> com o Dr. Marcio Leite Rodrigues.
-                <br><br>Agendamento direto pelo WhatsApp oficial com a equipe do Dr. Marcio Leite: <strong>(27) 99831-0528</strong>.
+                No consultório do <strong>Dr. Marcio Leite Rodrigues (CRM-ES 7917 | RQE 6134)</strong>, no <strong>Edifício WB Centro Médico, 2º Andar</strong> (Rua Cassiano Castelo, 396, Centro, Colatina - ES), em estrutura integrada à InPulse. Os exames disponíveis são:
+                <br>• <strong>Ecocardiograma</strong> (ecodopplercardiograma);
+                <br>• <strong>M.A.P.A. 24 horas</strong>, para avaliar a pressão arterial ao longo do dia e do sono;
+                <br>• <strong>Holter de 24 horas e de 7 dias</strong>, para palpitações e arritmias;
+                <br>• <strong>Eletrocardiograma (ECG)</strong>, feito durante a consulta;
+                <br>• <strong>Teste ergométrico</strong> (teste de esforço na esteira);
+                <br>• <strong>Ergoespirometria (TCPE)</strong>, que mede o VO2 máximo;
+                <br>• <strong>Tilt teste</strong> (teste de inclinação), para investigar desmaios e tonturas.
+                <br><br>A indicação de cada exame é definida caso a caso, na consulta. Agendamento pelo WhatsApp <strong>(27) 99831-0528</strong>.
               </p>
             </div>
           </div>
@@ -975,14 +994,16 @@
         </div>
 
         <div>
-          <h4 class="footer-heading">Consultas & Serviços</h4>
+          <h4 class="footer-heading">Exames & Consultas</h4>
           <ul class="footer-links">
-            <li><a href="#consultas">Consulta Cardiológica Completa</a></li>
-            <li><a href="#consultas">Check-up Preventivo do Coração</a></li>
-            <li><a href="#consultas">Risco Cirúrgico Pré-Operatório</a></li>
-            <li><a href="#consultas">Controle de Pressão e Colesterol</a></li>
-            <li><a href="#consultas">Cardiologia do Exercício & Prescrição</a></li>
-            <li><a href="#diferencial">Exames Complementares (InPulse)</a></li>
+            <li><a href="/exames/tilt-teste">Tilt Teste</a></li>
+            <li><a href="/exames/teste-ergometrico">Teste Ergométrico</a></li>
+            <li><a href="/exames/ergoespirometria">Ergoespirometria</a></li>
+            <li><a href="/exames/mapa-24-horas">MAPA 24 horas</a></li>
+            <li><a href="/exames/holter">Holter 24 horas e 7 dias</a></li>
+            <li><a href="/exames/ecocardiograma">Ecocardiograma</a></li>
+            <li><a href="/consultas/risco-cirurgico">Risco Cirúrgico</a></li>
+            <li><a href="/consultas/cardiologia-do-exercicio">Cardiologia do Exercício</a></li>
           </ul>
         </div>
 

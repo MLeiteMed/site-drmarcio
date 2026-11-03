@@ -1,0 +1,11 @@
+*.py
+*.md
+__pycache__/
+.claude/
+posts/
+estrategia/
+slides-prontos/
+stories-prontos/
+carrossel-*/
+carrossel-instagram.html
+fonts/
