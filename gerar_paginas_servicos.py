@@ -679,6 +679,7 @@ def pagina(slug, p):
           <li><a href="/#sobre">O Médico</a></li>
           <li><a href="/#consultas">Consultas</a></li>
           <li><a href="/#diferencial">Exames</a></li>
+          <li><a href="/blog">Artigos</a></li>
           <li><a href="/#faq">Dúvidas</a></li>
           <li><a href="/#localizacao">Consultório</a></li>
         </ul>
@@ -883,6 +884,12 @@ def pagina(slug, p):
 
 def sitemap():
     urls = [(SITE + "/", "1.0")] + [(SITE + url_pagina(s), "0.8") for s in PAGINAS]
+    try:
+        from gerar_artigos import ARTIGOS
+        urls.append((SITE + "/blog", "0.7"))
+        urls.extend((f"{SITE}/blog/{s}", "0.7") for s in ARTIGOS)
+    except ImportError:
+        pass
     itens = "\n".join(
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{ATUALIZADO}</lastmod>\n    <priority>{pr}</priority>\n  </url>"
         for u, pr in urls
