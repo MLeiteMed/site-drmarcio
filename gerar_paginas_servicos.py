@@ -13,8 +13,8 @@ from urllib.parse import quote
 RAIZ = Path(__file__).parent
 SITE = "https://www.drmarcioleite.com.br"
 WA_NUM = "5527998310528"
-ATUALIZADO = "2026-11-03"
-ATUALIZADO_BR = "03/11/2026"
+ATUALIZADO = "2026-11-27"
+ATUALIZADO_BR = "27/11/2026"
 
 ENDERECO_LINHA1 = "Edifício WB Centro Médico – 2º Andar"
 ENDERECO_LINHA2 = "Rua Cassiano Castelo, 396, Centro"
@@ -33,8 +33,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Tilt Teste",
         "resumo": "Investigação de desmaios (síncope) e tonturas ao ficar em pé.",
-        "title": "Tilt Teste em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Tilt teste (teste de inclinação) em Colatina-ES para investigar desmaios e tonturas ao ficar em pé. Veja como é feito, o preparo e agende pelo WhatsApp.",
+        "title": "Tilt Teste em Colatina-ES | Dr. Marcio Leite",
+        "description": "Tilt teste (teste de inclinação) em Colatina-ES para investigar desmaios e tonturas, com médico presente. Veja preparo e agende pelo WhatsApp.",
         "h1": "Tilt teste em Colatina",
         "aka": ["Teste de inclinação", "Tilt table test"],
         "lead": "O tilt teste, ou teste de inclinação, está indicado na investigação de desmaios. O exame é realizado com monitorização contínua do ritmo cardíaco e da pressão arterial com médico presente durante todo o exame.",
@@ -81,8 +81,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Teste Ergométrico",
         "resumo": "Teste de esforço na esteira com eletrocardiograma e pressão arterial.",
-        "title": "Teste Ergométrico em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Teste ergométrico (teste de esforço) em Colatina-ES com cardiologista com área de atuação em Ergometria. Para que serve, como é feito e preparo. Agende pelo WhatsApp.",
+        "title": "Teste Ergométrico em Colatina-ES | Dr. Marcio Leite",
+        "description": "Teste ergométrico (esteira) em Colatina-ES com cardiologista especialista em Ergometria (RQE 12690). Veja preparo e como funciona. Agende pelo WhatsApp.",
         "h1": "Teste ergométrico em Colatina",
         "aka": ["Teste de esforço", "Ergometria", "Teste da esteira"],
         "lead": "O teste ergométrico, também chamado de teste de esforço, avalia o coração durante o exercício na esteira, com registro contínuo do eletrocardiograma e medida da pressão arterial. Em Colatina-ES, o exame é realizado por mim, cardiologista com área de atuação em Ergometria (RQE 12690).",
@@ -117,6 +117,7 @@ PAGINAS = {
             ("Teste ergométrico precisa de jejum?", "Não. O recomendado é fazer uma refeição leve até 2 horas antes e evitar cafeína."),
             ("Quem não pode fazer o teste ergométrico?", "Algumas condições cardíacas agudas contraindicam o exame. A indicação é feita pelo médico solicitante e confirmada pelo cardiologista antes do teste."),
             ("Qual a diferença para a ergoespirometria?", "Os dois são feitos na esteira com eletrocardiograma. A ergoespirometria acrescenta uma máscara que analisa o ar respirado e mede o consumo de oxigênio (VO₂ máximo) e os limiares de treino."),
+            ("O resultado do teste ergométrico sai na hora?", "Sim. Como realizo e acompanho pessoalmente o teste ergométrico, o resultado já sai na hora, logo após o término do exame."),
         ],
         "relacionados": ["ergoespirometria", "cardiologia-do-exercicio", "ecocardiograma", "risco-cirurgico"],
     },
@@ -125,8 +126,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Ergoespirometria",
         "resumo": "Teste cardiopulmonar que mede VO₂ máximo e limiares de treino.",
-        "title": "Ergoespirometria em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Ergoespirometria (teste cardiopulmonar de exercício) em Colatina-ES: mede VO2 máximo e limiares de treino. Como é feito, preparo e agendamento pelo WhatsApp.",
+        "title": "Ergoespirometria em Colatina-ES | Dr. Marcio Leite",
+        "description": "Ergoespirometria (teste cardiopulmonar) em Colatina-ES: mede VO2 máximo e limiares de treino com cardiologista (RQE 12690). Agende pelo WhatsApp.",
         "h1": "Ergoespirometria em Colatina",
         "aka": ["Teste cardiopulmonar de exercício", "TCPE", "Teste de VO₂ máximo"],
         "lead": "A ergoespirometria, ou teste cardiopulmonar de exercício, é um teste de esforço na esteira com eletrocardiograma contínuo e análise dos gases da respiração. Em Colatina-ES, o exame é realizado por mim, cardiologista com área de atuação em Ergometria (RQE 12690).",
@@ -169,8 +170,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "MAPA 24 horas",
         "resumo": "Monitorização da pressão arterial durante o dia e o sono.",
-        "title": "MAPA 24 Horas em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "MAPA 24 horas (Holter de pressão) em Colatina-ES: mede a pressão arterial no dia a dia e durante o sono. Para que serve, preparo e agendamento pelo WhatsApp.",
+        "title": "MAPA 24 Horas em Colatina-ES | Dr. Marcio Leite",
+        "description": "Exame MAPA 24 horas (Holter de pressão) em Colatina-ES: mede a pressão arterial no dia a dia e no sono, com laudo de cardiologista. Agende no WhatsApp.",
         "h1": "MAPA 24 horas em Colatina",
         "aka": ["Monitorização Ambulatorial da Pressão Arterial", "Holter de pressão"],
         "lead": "A MAPA (Monitorização Ambulatorial da Pressão Arterial) mede a pressão automaticamente várias vezes ao longo de 24 horas, inclusive durante o sono. Em Colatina-ES, o exame é feito no mesmo endereço do meu consultório, com laudo de cardiologista.",
@@ -210,8 +211,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Holter 24 horas e 7 dias",
         "resumo": "Registro contínuo do ritmo do coração para palpitações e arritmias.",
-        "title": "Holter 24 Horas e 7 Dias em Colatina-ES | Dr. Marcio Leite",
-        "description": "Holter 24 horas e Holter de 7 dias em Colatina-ES: registro contínuo dos batimentos para investigar palpitações, tonturas e arritmias. Preparo e agendamento.",
+        "title": "Holter 24h e 7 Dias em Colatina-ES | Dr. Marcio Leite",
+        "description": "Holter 24 horas e 7 dias em Colatina-ES: monitora batimentos para investigar palpitações, tonturas e arritmias. Veja o preparo e agende pelo WhatsApp.",
         "h1": "Holter 24 horas e Holter de 7 dias em Colatina",
         "aka": ["Holter", "Eletrocardiografia dinâmica", "Holter de longa duração"],
         "lead": "O Holter é um pequeno gravador ligado a eletrodos no peito que registra todos os batimentos do coração durante a sua rotina. Em Colatina-ES, o aparelho é instalado no mesmo endereço do meu consultório, nas versões de 24 horas e de 7 dias, com laudo de cardiologista.",
@@ -253,10 +254,10 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Ecocardiograma",
         "resumo": "Ultrassom do coração: cavidades, válvulas e força de contração.",
-        "title": "Ecocardiograma em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Ecocardiograma (ecodopplercardiograma) em Colatina-ES: ultrassom do coração que avalia válvulas, cavidades e força de contração. Sem jejum. Agende pelo WhatsApp.",
+        "title": "Ecocardiograma em Colatina-ES | Dr. Marcio Leite",
+        "description": "Ecocardiograma bidimensional transtorácico (Doppler) em Colatina-ES. Ultrassom do coração sem jejum, no Ed. WB Centro Médico. Agende pelo WhatsApp.",
         "h1": "Ecocardiograma em Colatina",
-        "aka": ["Ecodopplercardiograma", "Ecocardiograma transtorácico", "Eco do coração"],
+        "aka": ["Ecodopplercardiograma", "Ecocardiograma bidimensional transtorácico", "Eco do coração"],
         "lead": "O ecocardiograma (ecodopplercardiograma) é o ultrassom do coração. Avalia o tamanho das cavidades, a força de contração, as válvulas e o fluxo de sangue com Doppler colorido. Em Colatina-ES, é feito no mesmo endereço do meu consultório, sem dor, sem radiação e sem jejum.",
         "o_que_e": [
             "Com o transdutor de ultrassom apoiado no tórax, o médico vê o coração em movimento e mede a fração de ejeção (a força de bombeamento), a espessura das paredes, o funcionamento das válvulas e a pressão estimada no pulmão.",
@@ -284,6 +285,7 @@ PAGINAS = {
             ("Ecocardiograma e ecodopplercardiograma são o mesmo exame?", "Sim. O nome completo é ecodopplercardiograma, porque o exame usa o Doppler para avaliar o fluxo de sangue. No dia a dia ele é chamado de ecocardiograma ou simplesmente eco."),
             ("Precisa de jejum para o ecocardiograma?", "Não. O ecocardiograma transtorácico não precisa de nenhum preparo especial."),
             ("O ecocardiograma dói?", "Não. O exame usa apenas ultrassom e gel sobre a pele, sem agulhas e sem radiação."),
+            ("Onde fazer ecocardiograma transtorácico em Colatina?", "Em Colatina-ES, o ecocardiograma bidimensional transtorácico é realizado no mesmo endereço do meu consultório, no Edifício WB Centro Médico (Rua Cassiano Castelo, 396, Centro), com agendamento pelo WhatsApp."),
         ],
         "relacionados": ["teste-ergometrico", "holter", "mapa-24-horas", "risco-cirurgico"],
     },
@@ -293,7 +295,7 @@ PAGINAS = {
         "nome": "Eletrocardiograma",
         "resumo": "Exame rápido e indolor da atividade elétrica do coração.",
         "title": "Eletrocardiograma (ECG) em Colatina-ES | Dr. Marcio Leite",
-        "description": "Eletrocardiograma (ECG) em Colatina-ES: exame rápido e indolor do ritmo do coração, para check-up, risco cirúrgico e sintomas. Sem jejum. Agende pelo WhatsApp.",
+        "description": "Eletrocardiograma (ECG) em Colatina-ES: exame rápido e indolor do ritmo cardíaco para check-up e risco cirúrgico. Sem jejum. Agende pelo WhatsApp.",
         "h1": "Eletrocardiograma em Colatina",
         "aka": ["ECG", "Eletrocardiograma de repouso", "Eletro"],
         "lead": "O eletrocardiograma (ECG) registra a atividade elétrica do coração em repouso. É rápido, indolor e não precisa de jejum. No meu consultório, em Colatina-ES, o ECG é feito durante a própria consulta, e eu interpreto o traçado na hora, junto com a sua avaliação.",
@@ -334,8 +336,8 @@ PAGINAS = {
         "tipo": "MedicalTest",
         "nome": "Espirometria",
         "resumo": "Prova de função pulmonar para falta de ar, asma e DPOC.",
-        "title": "Espirometria em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Espirometria (prova de função pulmonar) em Colatina-ES: avalia os pulmões antes e depois do broncodilatador, para falta de ar, asma e DPOC. Agende pelo WhatsApp.",
+        "title": "Espirometria em Colatina-ES | Dr. Marcio Leite",
+        "description": "Espirometria (prova de função pulmonar) em Colatina-ES: avalia pulmões para falta de ar, asma e DPOC no Ed. WB Centro Médico. Agende pelo WhatsApp.",
         "h1": "Espirometria em Colatina",
         "aka": ["Prova de função pulmonar", "Exame do sopro"],
         "lead": "A espirometria mede quanto ar os pulmões conseguem soprar e com que velocidade, antes e depois de um broncodilatador. Em Colatina-ES, o exame é feito no mesmo endereço do meu consultório.",
@@ -376,8 +378,8 @@ PAGINAS = {
         "tipo": "MedicalProcedure",
         "nome": "Risco Cirúrgico",
         "resumo": "Avaliação cardiológica antes de cirurgias, com parecer para a equipe.",
-        "title": "Risco Cirúrgico em Colatina-ES | Dr. Marcio Leite Rodrigues",
-        "description": "Avaliação de risco cirúrgico cardiológico (pré-operatório) em Colatina-ES com o Dr. Marcio Leite Rodrigues, cardiologista. O que levar e como funciona. Agende pelo WhatsApp.",
+        "title": "Risco Cirúrgico em Colatina-ES | Dr. Marcio Leite",
+        "description": "Avaliação de risco cirúrgico (pré-operatório) em Colatina-ES com cardiologista (RQE 6134). Parecer completo e o que levar. Agende pelo WhatsApp.",
         "h1": "Avaliação de risco cirúrgico em Colatina",
         "aka": ["Avaliação pré-operatória", "Parecer cardiológico para cirurgia"],
         "lead": "A avaliação de risco cirúrgico é uma consulta cardiológica feita antes de uma cirurgia para estimar o risco de complicações do coração e preparar você da melhor forma para o procedimento. Ao final, entrego um parecer para o cirurgião e o anestesista.",
@@ -420,7 +422,7 @@ PAGINAS = {
         "nome": "Cardiologia do Exercício",
         "resumo": "Avaliação antes do esporte e prescrição segura de treino.",
         "title": "Cardiologia do Exercício em Colatina-ES | Dr. Marcio Leite",
-        "description": "Cardiologia do exercício e do esporte em Colatina-ES: avaliação antes de treinar, check-up para atletas e prescrição segura de exercício, inclusive para cardiopatas.",
+        "description": "Cardiologia do exercício e esporte em Colatina-ES: avaliação antes de treinar, check-up para atletas e treino seguro. Agende pelo WhatsApp.",
         "h1": "Cardiologia do exercício em Colatina",
         "aka": ["Cardiologia do esporte", "Avaliação pré-participação esportiva", "Check-up para esporte"],
         "lead": "A cardiologia do exercício cuida de quem quer treinar com segurança: desde quem vai começar uma atividade física até corredores, ciclistas e atletas amadores, e também pessoas com doença cardíaca que precisam de um treino bem dosado. Em Colatina-ES, a avaliação é feita no meu consultório, com estrutura para exames de esforço no mesmo endereço.",
@@ -634,7 +636,9 @@ def pagina(slug, p):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="icon" type="image/jpeg" href="/images/simbolo-oficial-dr-marcio.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/style.css">
 
 {schema(slug, p)}
@@ -651,7 +655,7 @@ def pagina(slug, p):
       </div>
       <div class="top-bar-right">
         <span class="top-item">
-          WhatsApp Principal: <a href="{wa}" target="_blank" rel="noopener noreferrer" class="top-highlight">(27) 99831-0528</a>
+          WhatsApp Principal: <a href="{wa}" target="_blank" rel="noopener noreferrer" class="top-highlight" data-cta="{slug}-topbar">(27) 99831-0528</a>
         </span>
       </div>
     </div>
@@ -780,7 +784,7 @@ def pagina(slug, p):
                 </div>
                 <div>
                   <strong>Telefone e WhatsApp</strong>
-                  <a href="tel:+5527998310528">(27) 99831-0528</a>
+                  <a href="tel:+5527998310528" data-cta="{slug}-aside-tel">(27) 99831-0528</a>
                 </div>
                 <a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">Como chegar no Google Maps →</a>
               </div>
@@ -817,7 +821,7 @@ def pagina(slug, p):
             <a href="{wa}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" data-cta="{slug}-final">
               💬 Agendar pelo WhatsApp
             </a>
-            <a href="tel:+5527998310528" class="btn btn-outline-white btn-lg">
+            <a href="tel:+5527998310528" class="btn btn-outline-white btn-lg" data-cta="{slug}-final-tel">
               📞 Ligar para (27) 99831-0528
             </a>
           </div>
@@ -846,8 +850,8 @@ def pagina(slug, p):
             <li><span>{ENDERECO_LINHA1}</span></li>
             <li><span>{ENDERECO_LINHA2}</span></li>
             <li><span>{ENDERECO_LINHA3}</span></li>
-            <li><a href="https://wa.me/{WA_NUM}" target="_blank" rel="noopener noreferrer">WhatsApp Principal: (27) 99831-0528</a></li>
-            <li><a href="https://wa.me/5527992556722" target="_blank" rel="noopener noreferrer">WhatsApp Alternativo: (27) 99255-6722</a></li>
+            <li><a href="https://wa.me/{WA_NUM}" target="_blank" rel="noopener noreferrer" data-cta="{slug}-footer-wa1">WhatsApp Principal: (27) 99831-0528</a></li>
+            <li><a href="https://wa.me/5527992556722" target="_blank" rel="noopener noreferrer" data-cta="{slug}-footer-wa2">WhatsApp Alternativo: (27) 99255-6722</a></li>
           </ul>
         </div>
       </div>
