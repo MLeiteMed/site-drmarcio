@@ -606,7 +606,7 @@ def pagina(slug, p):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google tag (gtag.js) - Google Ads -->
+  <!-- Google tag (gtag.js) - Google Ads & GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-663683174"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -614,6 +614,7 @@ def pagina(slug, p):
     gtag('js', new Date());
 
     gtag('config', 'AW-663683174');
+    gtag('config', 'G-F474VTKF3L');
   </script>
 
   <title>{p['title']}</title>

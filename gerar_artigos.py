@@ -155,6 +155,64 @@ ARTIGOS = {
             ("Pressão 14 por 9 é alta?", "Veja a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
         ],
     },
+    "pressao-alta-pode-fazer-musculacao": {
+        "categoria": "Cardiologia e Exercício",
+        "publicado": "2026-11-27",
+        "publicado_br": "27/11/2026",
+        "fonte": "Barone Gibbs B et al. (AHA, 2021) e Ruivo JA & Alcântara P (2012)",
+        "nome": "Quem tem pressão alta pode fazer musculação?",
+        "resumo": "Entenda como o treino de força ajuda a baixar a pressão por horas, como combinar aeróbico e musculação e quando avaliar antes de treinar.",
+        "title": "Pressão alta: pode fazer musculação? | Dr. Marcio Leite",
+        "description": "Quem tem pressão alta pode fazer musculação? Sim. Veja como o treino ajuda a baixar a pressão, cuidados e avaliação em Colatina-ES.",
+        "h1": "Quem tem pressão alta pode fazer musculação?",
+        "lead": "Essa é uma das perguntas que mais ouço no meu consultório em Colatina-ES. E a resposta surpreende muita gente: pode, e deve — desde que a pressão esteja avaliada e o treino seja bem orientado.",
+        "secoes": [
+            {
+                "titulo": "Por que o treino de força ajuda quem tem hipertensão",
+                "paragrafos": [
+                    "Durante anos, muita gente ouviu que quem tem pressão alta só poderia caminhar. Hoje sabemos que o <strong>treino de força (musculação)</strong> também ajuda a controlar a pressão arterial e traz um benefício que pouca gente conhece: <strong>depois do exercício, a pressão costuma ficar mais baixa por horas</strong>.",
+                    "O melhor resultado vem da <strong>combinação</strong> de exercício aeróbico com musculação:",
+                ],
+                "lista": [
+                    "<strong>Exercício aeróbico:</strong> caminhada, bicicleta ou natação — a recomendação geral para adultos é de pelo menos <strong>150 minutos de atividade moderada por semana</strong>.",
+                    "<strong>Treino de força (musculação):</strong> pelo menos <strong>2 vezes por semana</strong>, complementando o aeróbico.",
+                    "<strong>Na prática do treino de força:</strong> costumo orientar <strong>cargas moderadas, com mais repetições</strong>, evitando prender a respiração durante o esforço.",
+                ],
+            },
+            {
+                "titulo": "Quando eu peço para esperar e avaliar primeiro",
+                "paragrafos": [
+                    "Embora o exercício seja um dos melhores aliados no controle da hipertensão, há momentos em que é mais seguro passar por avaliação cardiológica antes de começar ou retomar os treinos:",
+                ],
+                "lista": [
+                    "<strong>Pressão muito alta e ainda sem controle</strong> — primeiro ajustamos o controle pressórico, inclusive avaliando com <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> quando indicado.",
+                    "<strong>Sintomas durante o esforço</strong> — dor no peito, falta de ar desproporcional ou tontura ao treinar.",
+                ],
+            },
+            {
+                "titulo": "Treino com supervisão em Colatina",
+                "paragrafos": [
+                    "Cada caso é avaliado de forma individualizada, conforme a sua pressão, a sua idade e os outros fatores de risco. Na consulta de <a href=\"/consultas/cardiologia-do-exercicio\">cardiologia do exercício</a>, definimos juntos a liberação e a intensidade segura — com exames complementares, como o <a href=\"/exames/teste-ergometrico\">teste ergométrico</a>, indicados caso a caso.",
+                    "Prefere treinar com supervisão? Na <a href=\"https://www.inpulsecolatina.com.br/programas/reabilitacao-cardiovascular/\" target=\"_blank\" rel=\"noopener\">InPulse — Clínica de Exercício e Reabilitação Cardiopulmonar</a> (no 2º andar do Edifício WB Centro Médico, no mesmo endereço do consultório), o treino é orientado conforme a sua avaliação cardiológica.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "Meu objetivo na consulta não é afastar ninguém da academia, e sim permitir que você treine com segurança e regularidade. A maioria das pessoas com hipertensão sai da avaliação com mais liberdade para se exercitar.",
+            "Se você tem pressão alta e quer começar ou ajustar seu treino com segurança, agende uma avaliação com <a href=\"/\">cardiologista em Colatina</a>.",
+        ],
+        "faq": [
+            ("Quem tem pressão alta pode fazer musculação todos os dias?", "A recomendação geral é combinar exercício aeróbico (pelo menos 150 minutos moderados por semana) com treino de força pelo menos 2 vezes por semana. A frequência ideal depende da sua pressão, do condicionamento e da avaliação médica."),
+            ("A musculação faz a pressão subir demais?", "Durante o esforço a pressão sobe momentaneamente, o que é esperado, mas após o treino ela tende a ficar mais baixa por horas. Usar cargas moderadas, mais repetições e manter a pressão controlada reduz riscos."),
+            ("Preciso de avaliação médica antes de entrar na academia com hipertensão?", "Sim, especialmente se a pressão ainda não está controlada, se você é sedentário há muito tempo ou se sente dor no peito, falta de ar ou tontura aos esforços."),
+        ],
+        "relacionados": [
+            ("Cardiologia do Exercício", "Avaliação antes de treinar e prescrição segura de exercício em Colatina-ES.", "/consultas/cardiologia-do-exercicio"),
+            ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono.", "/exames/mapa-24-horas"),
+            ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
+            ("Pressão 14 por 9 é alta?", "Veja a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
+        ],
+    },
 }
 
 
@@ -178,7 +236,7 @@ def head_comum(title, description, url, og_type="article"):
     return f"""  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google tag (gtag.js) - Google Ads -->
+  <!-- Google tag (gtag.js) - Google Ads & GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-663683174"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -186,6 +244,7 @@ def head_comum(title, description, url, og_type="article"):
     gtag('js', new Date());
 
     gtag('config', 'AW-663683174');
+    gtag('config', 'G-F474VTKF3L');
   </script>
 
   <title>{title}</title>
@@ -646,6 +705,29 @@ def render_indice():
 """
 
 
+def atualizar_home():
+    home = RAIZ / "index.html"
+    if not home.exists():
+        return
+    html = home.read_text(encoding="utf-8")
+    marcador = re.compile(r"<!-- ARTIGOS-HOME:START -->.*?<!-- ARTIGOS-HOME:END -->", re.S)
+    if not marcador.search(html):
+        return
+    recentes = list(ARTIGOS.items())[-3:][::-1]
+    cards = "".join(
+        f"""
+          <a class="related-card" href="/blog/{slug}">
+            <span class="section-tag">{a['categoria']}</span>
+            <h3>{a['nome']}</h3>
+            <p>{a['resumo']}</p>
+          </a>"""
+        for slug, a in recentes
+    )
+    bloco = f'<!-- ARTIGOS-HOME:START -->\n        <div class="related-grid">{cards}\n        </div>\n        <!-- ARTIGOS-HOME:END -->'
+    home.write_text(marcador.sub(bloco, html), encoding="utf-8")
+    print("ok index.html (artigos recentes)")
+
+
 def main():
     indice = RAIZ / "blog" / "index.html"
     indice.parent.mkdir(parents=True, exist_ok=True)
@@ -657,6 +739,8 @@ def main():
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text(render_artigo(slug, dados), encoding="utf-8")
         print("ok", destino.relative_to(RAIZ))
+
+    atualizar_home()
 
 
 if __name__ == "__main__":
