@@ -15,8 +15,8 @@ from urllib.parse import quote
 RAIZ = Path(__file__).parent
 SITE = "https://www.drmarcioleite.com.br"
 WA_NUM = "5527998310528"
-ATUALIZADO = "2026-11-27"
-ATUALIZADO_BR = "27/11/2026"
+ATUALIZADO = "2026-12-08"
+ATUALIZADO_BR = "08/12/2026"
 
 ENDERECO_LINHA1 = "Edifício WB Centro Médico – 2º Andar"
 ENDERECO_LINHA2 = "Rua Cassiano Castelo, 396, Centro"
@@ -211,6 +211,262 @@ ARTIGOS = {
             ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono.", "/exames/mapa-24-horas"),
             ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
             ("Pressão 14 por 9 é alta?", "Veja a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
+        ],
+    },
+    "apneia-do-sono-e-coracao": {
+        "categoria": "Sono e Coração",
+        "publicado": "2026-12-02",
+        "publicado_br": "02/12/2026",
+        "fonte": "Yeghiazarians Y et al. Obstructive Sleep Apnea and Cardiovascular Disease: A Scientific Statement From the American Heart Association. Circulation. 2021;144:e56–e67",
+        "nome": "Ronco alto e apneia do sono",
+        "resumo": "Entenda como a apneia do sono sobrecarrega o coração, sua relação com pressão difícil de controlar e arritmias, e quando investigar.",
+        "title": "Apneia do sono, ronco e coração | Dr. Marcio Leite",
+        "description": "Ronco alto com pausas pode ser apneia do sono e sobrecarregar o coração e a pressão. Entenda os sinais em Colatina-ES e agende no WhatsApp.",
+        "h1": "Ronco alto e apneia do sono: quando o coração entra em alerta",
+        "lead": "Ronco alto com pausas na respiração que outra pessoa percebe não é apenas um incômodo para quem dorme ao lado. Pode ser apneia obstrutiva do sono — uma condição muito comum que mantém a pressão alta e sobrecarrega o coração durante a noite.",
+        "secoes": [
+            {
+                "titulo": "O que acontece no coração durante a apneia do sono",
+                "paragrafos": [
+                    "Na apneia obstrutiva do sono, a via aérea se fecha de forma repetida enquanto você dorme. A respiração faz pausas, o oxigênio cai de maneira intermitente, o sono se fragmenta e o coração passa a noite trabalhando sob estresse.",
+                    "Pelos dados reunidos pela American Heart Association (AHA), cerca de <strong>1 em cada 3 homens</strong> de meia-idade (34%) e cerca de <strong>1 em cada 6 mulheres</strong> (17%) preenchem critério para apneia do sono. O maior desafio é que quase ninguém sabe: cerca de <strong>9 em cada 10 pessoas</strong> (86% a 95% em levantamentos populacionais) com apneia clinicamente importante nunca receberam o diagnóstico.",
+                ],
+            },
+            {
+                "titulo": "Pressão alta difícil de controlar e arritmias",
+                "paragrafos": [
+                    "No consultório em Colatina-ES, a relação entre sono e saúde cardiovascular aparece com frequência. Segundo a revisão da AHA, a apneia do sono é especialmente comum em quem convive com doenças do coração:",
+                ],
+                "lista": [
+                    "<strong>Pressão difícil de controlar:</strong> entre 30% e 50% das pessoas com hipertensão têm apneia do sono — e, quando a pressão não baixa mesmo com medicação (hipertensão resistente), esse número chega a até <strong>8 em cada 10</strong> (até 80%).",
+                    "<strong>Arritmias e insuficiência cardíaca:</strong> a apneia também está presente em 40% a 80% dos pacientes com fibrilação atrial, insuficiência cardíaca, doença das artérias do coração ou histórico de AVC.",
+                    "<strong>Sinais de suspeita no dia a dia:</strong> ronco alto com pausas observadas por outra pessoa, engasgos noturnos, sono que não descansa e sonolência durante o dia, às vezes até ao dirigir.",
+                ],
+            },
+            {
+                "titulo": "Como investigo no consultório e o papel dos exames",
+                "paragrafos": [
+                    "Quando avalio um paciente de Colatina ou da região Noroeste do ES com suspeita de apneia, o ponto de partida é sempre a <strong>consulta médica detalhada</strong> — muitas vezes ouvindo também quem dorme ao lado — acompanhada do <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a>.",
+                    "A escolha dos exames complementares é feita <strong>caso a caso</strong>, conforme os sintomas, a pressão e o risco cardiovascular de cada pessoa. Além da investigação específica do sono, exames cardiológicos ajudam a avaliar as repercussões no coração:",
+                ],
+                "lista": [
+                    "<strong><a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a>:</strong> mede a pressão arterial ao longo do dia e do sono, ajudando a identificar se a pressão continua elevada durante a madrugada ou se há hipertensão difícil de controlar.",
+                    "<strong><a href=\"/exames/holter\">Holter 24 horas e 7 dias</a>:</strong> registra continuamente o ritmo cardíaco para investigar palpitações e arritmias associadas, como a fibrilação atrial.",
+                    "<strong><a href=\"/exames/ecocardiograma\">Ecocardiograma</a>:</strong> ultrassom do coração que avalia estrutura, válvulas e força de bombeamento.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "A boa notícia é que a apneia do sono tem tratamento. Tudo começa por uma avaliação individualizada, que pode envolver mudança de hábitos, perda de peso quando indicada e outras opções terapêuticas conforme a gravidade de cada caso.",
+            "Se você ronca alto com pausas na respiração, acorda cansado ou tem <a href=\"/blog/pressao-14-por-9-e-alta\">pressão difícil de controlar</a>, vale conversar com um <a href=\"/\">cardiologista em Colatina</a>. No meu consultório, realizamos a consulta e exames como <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a>, <a href=\"/exames/holter\">Holter</a> e <a href=\"/exames/ecocardiograma\">ecocardiograma</a> no mesmo endereço.",
+        ],
+        "faq": [
+            ("Todo ronco significa apneia do sono?", "Não. O ronco simples pode ocorrer sem interrupções da respiração. A suspeita de apneia do sono aumenta quando há ronco alto com pausas presenciadas por outra pessoa, engasgos noturnos, sonolência diurna ou pressão alta difícil de controlar."),
+            ("Por que a apneia do sono atrapalha o controle da pressão arterial?", "As pausas repetidas na respiração provocam quedas intermitentes de oxigênio e fragmentam o sono, ativando respostas de estresse sobre os vasos e o coração durante a madrugada. Por isso, até 80% das pessoas com hipertensão resistente têm apneia do sono."),
+            ("Como o cardiologista avalia quem tem suspeita de apneia?", "O ponto de partida é a consulta clínica e o eletrocardiograma. Exames complementares são indicados caso a caso: além do exame específico do sono, o MAPA 24 horas, o Holter e o ecocardiograma podem ajudar a avaliar pressão, ritmo e estrutura do coração."),
+        ],
+        "relacionados": [
+            ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono em Colatina-ES.", "/exames/mapa-24-horas"),
+            ("Holter 24 horas e 7 dias", "Registro contínuo do ritmo cardíaco para investigar arritmias.", "/exames/holter"),
+            ("Ecocardiograma", "Ultrassom do coração para avaliar estrutura, válvulas e função cardíaca.", "/exames/ecocardiograma"),
+            ("Pressão 14 por 9 é alta?", "Veja a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
+        ],
+    },
+    "relogio-inteligente-e-coracao": {
+        "categoria": "Arritmias e Tecnologia",
+        "publicado": "2026-12-02",
+        "publicado_br": "02/12/2026",
+        "fonte": "Perez MV et al. N Engl J Med. 2019;381:1909–1917; estudo de validação de notificação de hipertensão (FDA, 2025); Lee HS et al. WATCH-LV, AHA Scientific Sessions 2026 (resumo preliminar); Rosman L et al. JAHA. 2024;13:e033750",
+        "nome": "O que o relógio sabe sobre o coração",
+        "resumo": "Entenda onde o smartwatch ajuda no ritmo cardíaco, por que ele não substitui aparelho de pressão nem ECG completo e o que fazer se apitar.",
+        "title": "Relógio inteligente e coração | Dr. Marcio Leite",
+        "description": "O smartwatch detecta arritmias, mas tem limites na pressão e no infarto. Saiba quando procurar cardiologista em Colatina-ES. Agende pelo WhatsApp.",
+        "h1": "O que o relógio inteligente sabe sobre o seu coração — e o que ele não sabe",
+        "lead": "Cada vez mais pessoas trazem o smartwatch para a consulta em Colatina-ES mostrando alertas de batimento ou traçados feitos no pulso. O relógio ajuda, sim — principalmente para perceber alterações do ritmo —, mas tem limites importantes que você precisa conhecer.",
+        "secoes": [
+            {
+                "titulo": "Onde o smartwatch ajuda: ritmo e fibrilação atrial",
+                "paragrafos": [
+                    "O ponto forte do relógio inteligente é acompanhar a frequência e o ritmo dos batimentos. Ele pode avisar sobre possíveis arritmias antes mesmo de surgir algum sintoma — principalmente a <strong>fibrilação atrial</strong>.",
+                    "Em um grande estudo publicado no <em>New England Journal of Medicine</em> (Perez MV et al., 2019), o monitoramento por relógio ajudou a sinalizar suspeitas de fibrilação atrial em pessoas que ainda não tinham diagnóstico. Quando uma palpitação vem e passa rápido, o registro do momento ajuda muito na conversa no consultório.",
+                ],
+            },
+            {
+                "titulo": "Os limites do relógio: pressão alta, infarto e força do coração",
+                "paragrafos": [
+                    "Apesar da utilidade no ritmo, o relógio no pulso não substitui aparelhos médicos validados nem o exame cardiológico completo. Três limitações merecem atenção:",
+                ],
+                "lista": [
+                    "<strong>Ele não mede a pressão de verdade:</strong> recursos de notificação de hipertensão no relógio apenas estimam um padrão no pulso. Em um estudo de validação avaliado pelo FDA em 2025, o alerta de pressão alta deixou passar cerca de <strong>6 em cada 10</strong> pessoas com hipertensão. Pressão se mede com aparelho de braço validado e, quando indicado, com o <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a>.",
+                    "<strong>O eletro do relógio é apenas uma foto:</strong> o traçado de pulso usa uma só derivação — ajuda a observar o ritmo naquele instante, mas <strong>não descarta um infarto</strong>. Na consulta, o <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a> padrão analisa 12 derivações ao mesmo tempo.",
+                    "<strong>“Coração fraco” ainda é estudo inicial:</strong> no congresso americano de cardiologia de 2026 (AHA Scientific Sessions, estudo WATCH-LV), um resumo preliminar sugeriu que a análise por inteligência artificial do ECG do relógio pode ajudar a identificar redução da força de bombeamento do coração. É um achado ainda inicial, que precisa de mais estudos e não substitui o <a href=\"/exames/ecocardiograma\">ecocardiograma</a>.",
+                ],
+            },
+            {
+                "titulo": "O relógio apitou. E agora?",
+                "paragrafos": [
+                    "Os avisos no pulso também podem gerar medo sem necessidade. Em um estudo com pacientes com fibrilação atrial (Rosman L et al., JAHA, 2024), <strong>1 em cada 5</strong> relatou medo intenso ligado aos alertas do relógio.",
+                    "Por isso, quando o dispositivo emitir um aviso, a conduta mais segura é <strong>nem pânico, nem ignorar</strong>:",
+                ],
+                "lista": [
+                    "<strong>Guarde o registro:</strong> salve o PDF ou o histórico do episódio no celular e anote o horário e o que você sentiu.",
+                    "<strong>Traga para a consulta:</strong> o ponto de partida é a avaliação clínica com <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a>. Na consulta, eu junto o que o relógio registrou com a sua história e o exame físico.",
+                    "<strong>Exames complementares caso a caso:</strong> se for preciso confirmar uma arritmia que vai e volta, avaliar a pressão nas 24 horas ou checar a função cardíaca, exames como <a href=\"/exames/holter\">Holter 24 horas e 7 dias</a>, <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> ou <a href=\"/exames/ecocardiograma\">ecocardiograma</a> são indicados de forma individualizada.",
+                ],
+            },
+            {
+                "titulo": "Não espere o relógio nos sinais de emergência",
+                "paragrafos": [
+                    "<strong>Atenção:</strong> dor no peito, desmaio ou falta de ar forte exigem avaliação imediata no pronto-socorro ou pelo <strong>192 (SAMU)</strong> — <strong>mesmo que o relógio diga que está tudo bem</strong>.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "Quando o paciente traz o relógio na consulta, eu valorizo o registro como uma pista inicial, mas nunca como diagnóstico isolado. Avaliar o histórico completo é o que evita tanto o susto desnecessário quanto deixar passar um problema real.",
+            "Se o seu smartwatch emitiu alertas ou você tem sentido o coração acelerar ou falhar, agende uma avaliação com <a href=\"/\">cardiologista em Colatina</a>. Atendo Colatina e toda a região Noroeste do ES, com estrutura para <a href=\"/exames/eletrocardiograma\">ECG</a>, <a href=\"/exames/holter\">Holter</a> e <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> no mesmo endereço.",
+        ],
+        "faq": [
+            ("O eletrocardiograma do relógio inteligente substitui o ECG do consultório?", "Não. O relógio registra apenas uma derivação e serve como apoio inicial para observar o ritmo. Ele não descarta infarto e não substitui o eletrocardiograma completo de 12 derivações avaliado pelo cardiologista."),
+            ("Posso confiar no alerta de pressão alta do smartwatch?", "Não para confirmar ou descartar hipertensão. Em um estudo de validação avaliado pelo FDA em 2025, o alerta deixou passar cerca de 6 em cada 10 pessoas com pressão alta. A medida confiável usa aparelho de braço e, quando indicado, o MAPA 24 horas."),
+            ("O que fazer se o relógio avisar possível fibrilação atrial?", "Não entre em pânico e nem ignore o aviso: salve o registro do aplicativo e leve à consulta cardiológica. A partir da avaliação clínica e do ECG, definimos caso a caso a necessidade de exames como o Holter. Se houver dor no peito, desmaio ou falta de ar forte, procure o pronto-socorro na hora."),
+        ],
+        "relacionados": [
+            ("Eletrocardiograma (ECG)", "Exame rápido de 12 derivações realizado na própria consulta em Colatina-ES.", "/exames/eletrocardiograma"),
+            ("Holter 24 horas e 7 dias", "Registro contínuo do ritmo cardíaco para investigar arritmias e palpitações.", "/exames/holter"),
+            ("MAPA 24 horas", "Medição confiável da pressão arterial durante o dia e o sono.", "/exames/mapa-24-horas"),
+            ("Desmaiou? 5 sinais de alerta", "Saiba quando o desmaio merece investigação cardiológica.", "/blog/desmaio-quando-investigar"),
+        ],
+    },
+    "diabetes-e-infarto-silencioso": {
+        "categoria": "Prevenção Cardiovascular",
+        "publicado": "2026-12-08",
+        "publicado_br": "08/12/2026",
+        "fonte": "Gupta N, Elnour AA, Sadeq A, Gupta R. Diabetes and the heart: coronary artery disease. ESC e-Journal of Cardiology Practice, vol. 22, 2022",
+        "nome": "Diabetes e infarto silencioso",
+        "resumo": "Entenda por que quem tem diabetes pode infartar sem dor no peito, quais sinais atípicos merecem atenção e por que avaliar o coração antes do sintoma.",
+        "title": "Diabetes e infarto silencioso: sinais | Dr. Marcio Leite",
+        "description": "Quem tem diabetes pode infartar sem dor no peito. Conheça os sinais de alerta e como avaliamos o coração em Colatina-ES. Agende pelo WhatsApp.",
+        "h1": "Tem diabetes? O infarto nem sempre dá dor no peito",
+        "lead": "Muita gente ainda imagina que o infarto sempre vem com uma dor forte apertando o peito. Em quem tem diabetes, isso nem sempre acontece: a sensibilidade dos nervos pode mudar e o aviso do coração pode ser discreto — ou até passar despercebido.",
+        "secoes": [
+            {
+                "titulo": "Por que o infarto pode ser silencioso no diabetes",
+                "paragrafos": [
+                    "Com o tempo, o diabetes pode afetar os nervos responsáveis por levar a sensação de dor (neuropatia autonômica diabética) e alterar o limiar de dor do organismo. Por isso, a falta de circulação nas artérias do coração pode acontecer sem o desconforto clássico no peito.",
+                    "Em um estudo citado em revisão da Sociedade Europeia de Cardiologia (Gupta N et al., 2022), <strong>quase 3 em cada 10 pessoas com diabetes</strong> (28,5%) apresentavam sinais de um infarto que ocorreu sem ser percebido.",
+                ],
+            },
+            {
+                "titulo": "Outros sinais de aviso que merecem atenção",
+                "paragrafos": [
+                    "Em vez da dor típica no peito, o coração pode dar sinais diferentes — que muitas vezes são confundidos com cansaço ou problema no estômago:",
+                ],
+                "lista": [
+                    "<strong>Sensação de “má digestão” ou queimação</strong> na boca do estômago, sem explicação clara.",
+                    "<strong>Falta de ar</strong> nova ou fora do habitual, mesmo em esforços leves.",
+                    "<strong>Tontura, mal-estar ou suor frio</strong> fora do comum.",
+                    "<strong>Dor ou desconforto</strong> no pescoço, na mandíbula, nos ombros ou nas costas.",
+                ],
+            },
+            {
+                "titulo": "Por que não esperar a dor para cuidar do coração",
+                "paragrafos": [
+                    "No consultório em Colatina-ES, quando acompanho pacientes com diabetes, eu não espero surgir dor no peito para olhar o coração. Proteger as artérias exige uma visão ampla — muito além do exame de glicose:",
+                ],
+                "lista": [
+                    "<strong>Controle multifatorial:</strong> avaliamos em conjunto pressão arterial, colesterol, tabagismo, peso e rotina de atividade física.",
+                    "<strong>Consulta e <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a>:</strong> são o ponto de partida para conhecer o seu risco cardiovascular e traçar a prevenção.",
+                    "<strong>Exames complementares caso a caso:</strong> quando indicados conforme idade, tempo de diabetes, sintomas e fatores de risco, exames como <a href=\"/exames/teste-ergometrico\">teste ergométrico</a>, <a href=\"/exames/ecocardiograma\">ecocardiograma</a> ou <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> ajudam a aprofundar a avaliação.",
+                ],
+            },
+            {
+                "titulo": "Quando procurar o pronto-socorro na hora",
+                "paragrafos": [
+                    "<strong>Atenção:</strong> sintoma forte, novo ou que não passa — seja falta de ar intensa, suor frio, tontura importante ou desconforto no peito, pescoço, mandíbula ou estômago — é <strong>emergência médica</strong>. Procure imediatamente o pronto-socorro ou ligue <strong>192 (SAMU)</strong>.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "Depois de mais de 20 anos cuidando de pacientes graves em UTI, vejo de perto como o diabetes aumenta o risco cardiovascular de forma silenciosa. Quando acompanhamos pressão, colesterol, hábitos e coração de perto antes dos sintomas, ganhamos tempo e segurança.",
+            "Se você tem diabetes em Colatina ou na região Noroeste do ES e faz tempo que não avalia o coração, agende uma consulta com <a href=\"/\">cardiologista em Colatina</a>. Realizamos consulta e exames como <a href=\"/exames/eletrocardiograma\">ECG</a>, <a href=\"/exames/teste-ergometrico\">teste ergométrico</a> e <a href=\"/exames/ecocardiograma\">ecocardiograma</a> no mesmo endereço.",
+        ],
+        "faq": [
+            ("Quem tem diabetes pode ter infarto sem sentir dor no peito?", "Sim. O diabetes pode reduzir a sensibilidade dos nervos e alterar a percepção da dor. Em um estudo citado pela Sociedade Europeia de Cardiologia, quase 3 em cada 10 diabéticos tinham sinais de um infarto silencioso."),
+            ("Quais sintomas podem substituir a dor no peito no diabético?", "Sensação de má digestão ou queimação, falta de ar fora do habitual, tontura, suor frio sem motivo claro e dor no pescoço, mandíbula, ombros ou costas. Diante de sintoma forte, novo ou persistente, procure o pronto-socorro ou ligue 192."),
+            ("Todo paciente com diabetes precisa fazer vários exames cardíacos?", "Não existe um pacote fixo igual para todos. O ponto de partida é a consulta cardiológica com avaliação do risco global e eletrocardiograma; exames complementares como teste ergométrico, ecocardiograma ou MAPA 24 horas são indicados caso a caso."),
+        ],
+        "relacionados": [
+            ("Eletrocardiograma (ECG)", "Registro rápido da atividade elétrica do coração feito na própria consulta.", "/exames/eletrocardiograma"),
+            ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
+            ("Ecocardiograma", "Ultrassom do coração para avaliar estrutura, válvulas e força de bombeamento.", "/exames/ecocardiograma"),
+            ("Pressão 14 por 9 é alta?", "Entenda a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
+        ],
+    },
+    "pre-treino-energetico-e-coracao": {
+        "categoria": "Cardiologia e Exercício",
+        "publicado": "2026-12-08",
+        "publicado_br": "08/12/2026",
+        "fonte": "Marcus GM et al. Caffeine and Cardiovascular Disease: A Scientific Statement From the American Heart Association. Circulation. 2026;154:e345–e355",
+        "nome": "Pré-treino, energético e o coração",
+        "resumo": "Entenda por que a cafeína concentrada de pré-treinos e energéticos não é igual ao café do dia a dia e o que observar antes de treinar.",
+        "title": "Pré-treino, energético e coração | Dr. Marcio Leite",
+        "description": "Pré-treino e energético somam cafeína ao café do dia e podem elevar a pressão no treino. Veja cuidados em Colatina-ES e agende pelo WhatsApp.",
+        "h1": "Pré-treino não é um cafezinho a mais: o que diz a cardiologia",
+        "lead": "Muita gente recorre ao pré-treino ou ao energético para ganhar disposição na academia depois de um dia cansativo, sem perceber quanta cafeína está somando. Para o coração, o que pesa não é uma dose isolada — é a soma do seu dia e o seu perfil de risco.",
+        "secoes": [
+            {
+                "titulo": "O limite seguro do café não vale automaticamente para suplementos",
+                "paragrafos": [
+                    "Em 2026, a American Heart Association (AHA) publicou uma declaração científica revisando cafeína e saúde cardiovascular (Marcus GM et al., <em>Circulation</em>, 2026). Para a maioria dos adultos saudáveis, consumir até <strong>400 mg de cafeína por dia</strong> — o equivalente a cerca de 3 a 5 xícaras de café (240 ml) — é considerado seguro.",
+                    "O ponto que muita gente desconhece é que esses dados vêm principalmente do <strong>café natural</strong>. A própria AHA ressalta que os benefícios vistos com o café não devem ser extrapolados automaticamente para produtos sintéticos ou cafeína concentrada em alta dose.",
+                    "No caso de <strong>energéticos</strong>, os estudos ainda são limitados, mas em geral sugerem elevação da pressão arterial (sistólica e diastólica), inclusive durante o exercício — o que pede atenção redobrada em quem já tem pressão alta.",
+                ],
+            },
+            {
+                "titulo": "O que eu pergunto na consulta quando alguém toma pré-treino",
+                "paragrafos": [
+                    "No meu consultório em Colatina-ES, não proíbo nem libero nada no automático. Quando um paciente me conta que usa pré-treino ou energético para treinar, avalio quatro pontos:",
+                ],
+                "lista": [
+                    "<strong>Quanto e quantas vezes:</strong> a dose usada e a frequência semanal, lembrando que a quantidade de cafeína varia bastante de um produto para outro.",
+                    "<strong>A soma do dia inteiro:</strong> quantas xícaras de café, chás ou refrigerantes com cafeína a pessoa já tomou antes do treino.",
+                    "<strong>Pressão arterial e sintomas:</strong> se há histórico de <a href=\"/blog/pressao-14-por-9-e-alta\">pressão alta</a> ou episódios de palpitação.",
+                    "<strong>Histórico familiar:</strong> se existem casos de doença cardíaca precoce ou morte súbita na família.",
+                ],
+            },
+            {
+                "titulo": "Quando parar o treino e procurar atendimento",
+                "paragrafos": [
+                    "Durante o exercício, o coração acelera naturalmente, mas alguns sinais não devem ser ignorados. <strong>Interrompa o treino e procure atendimento médico</strong> se o coração disparar fora do normal ou vier acompanhado de:",
+                ],
+                "lista": [
+                    "<strong>Tontura</strong> ou sensação de quase desmaio.",
+                    "<strong>Falta de ar forte</strong> e desproporcional ao esforço.",
+                    "<strong>Dor ou aperto no peito.</strong>",
+                ],
+            },
+            {
+                "titulo": "Avaliação cardiológica e treino supervisionado em Colatina",
+                "paragrafos": [
+                    "Se você treina com regularidade — ou quer começar com segurança —, a consulta de <a href=\"/consultas/cardiologia-do-exercicio\">cardiologia do exercício</a> com <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a> é o ponto de partida para orientar a intensidade ideal. Exames complementares como o <a href=\"/exames/teste-ergometrico\">teste ergométrico</a> ou o <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> são definidos caso a caso.",
+                    "Prefere treinar com supervisão? Na <a href=\"https://www.inpulsecolatina.com.br/programas/reabilitacao-cardiovascular/\" target=\"_blank\" rel=\"noopener\">InPulse — Clínica de Exercício e Reabilitação Cardiopulmonar</a> (no 2º andar do Edifício WB Centro Médico, no mesmo endereço do consultório), o treino é acompanhado e ajustado à sua avaliação cardiológica.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "O problema raramente é uma xícara de café isolada, e sim somar café ao longo do dia com doses concentradas de cafeína no pré-treino — muitas vezes sem saber como está a pressão ou o ritmo do coração.",
+            "Se você usa pré-treino ou energético e quer confirmar se isso combina com o seu coração, agende uma avaliação com <a href=\"/\">cardiologista em Colatina</a>. Atendo pacientes de Colatina e da região Noroeste do ES, com consulta e exames no mesmo endereço.",
+        ],
+        "faq": [
+            ("Quanta cafeína por dia é considerada segura para o coração?", "Segundo declaração científica da American Heart Association (2026), até 400 mg de cafeína por dia (cerca de 3 a 5 xícaras de café de 240 ml) é considerado seguro para a maioria dos adultos saudáveis. Porém, esse dado vem principalmente do café, não de suplementos concentrados."),
+            ("Quem tem pressão alta pode tomar pré-treino ou energético?", "Merece cautela e avaliação individualizada. Estudos com energéticos sugerem aumento da pressão arterial, inclusive durante o esforço físico, o que pode trazer risco maior em pessoas com hipertensão."),
+            ("Sentir o coração disparar depois do pré-treino é normal?", "A cafeína em alta dose pode provocar palpitações e desconforto. Se durante o treino o coração disparar fora do normal ou vier com tontura, falta de ar forte ou dor no peito, pare imediatamente o exercício e procure atendimento médico."),
+        ],
+        "relacionados": [
+            ("Cardiologia do Exercício", "Avaliação antes de treinar e prescrição segura de exercício em Colatina-ES.", "/consultas/cardiologia-do-exercicio"),
+            ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
+            ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono.", "/exames/mapa-24-horas"),
+            ("Quem tem pressão alta pode fazer musculação?", "Entenda como o treino de força ajuda a baixar a pressão por horas.", "/blog/pressao-alta-pode-fazer-musculacao"),
         ],
     },
 }

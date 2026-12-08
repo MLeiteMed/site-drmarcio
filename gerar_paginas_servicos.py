@@ -884,16 +884,19 @@ def pagina(slug, p):
 
 
 def sitemap():
-    urls = [(SITE + "/", "1.0")] + [(SITE + url_pagina(s), "0.8") for s in PAGINAS]
+    blog_atualizado = ATUALIZADO
+    urls = []
     try:
-        from gerar_artigos import ARTIGOS
-        urls.append((SITE + "/blog", "0.7"))
-        urls.extend((f"{SITE}/blog/{s}", "0.7") for s in ARTIGOS)
+        from gerar_artigos import ARTIGOS, ATUALIZADO as blog_atualizado
+        urls.append((SITE + "/", "1.0", blog_atualizado))
+        urls.extend((SITE + url_pagina(s), "0.8", ATUALIZADO) for s in PAGINAS)
+        urls.append((SITE + "/blog", "0.7", blog_atualizado))
+        urls.extend((f"{SITE}/blog/{s}", "0.7", a.get("publicado", blog_atualizado)) for s, a in ARTIGOS.items())
     except ImportError:
-        pass
+        urls = [(SITE + "/", "1.0", ATUALIZADO)] + [(SITE + url_pagina(s), "0.8", ATUALIZADO) for s in PAGINAS]
     itens = "\n".join(
-        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{ATUALIZADO}</lastmod>\n    <priority>{pr}</priority>\n  </url>"
-        for u, pr in urls
+        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{mod}</lastmod>\n    <priority>{pr}</priority>\n  </url>"
+        for u, pr, mod in urls
     )
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{itens}\n</urlset>\n'
 
