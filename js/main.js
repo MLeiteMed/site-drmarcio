@@ -30,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
     if (questionBtn) {
+      questionBtn.setAttribute('aria-expanded', item.classList.contains('active') ? 'true' : 'false');
       questionBtn.addEventListener('click', () => {
         const isActive = item.classList.contains('active');
         
@@ -37,11 +38,14 @@ document.addEventListener('DOMContentLoaded', () => {
         faqItems.forEach(otherItem => {
           if (otherItem !== item) {
             otherItem.classList.remove('active');
+            const otherBtn = otherItem.querySelector('.faq-question');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
           }
         });
 
         // Alterna o atual
         item.classList.toggle('active', !isActive);
+        questionBtn.setAttribute('aria-expanded', !isActive ? 'true' : 'false');
       });
     }
   });

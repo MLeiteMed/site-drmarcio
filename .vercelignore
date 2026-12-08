@@ -11,3 +11,7 @@ carrossel-instagram.html
 fonts/
 Artigos/
 *.pdf
+images/ia-*
+images/Slide-*
+images/avatar-instagram-*
+images/*.txt
