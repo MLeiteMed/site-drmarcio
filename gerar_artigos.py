@@ -15,8 +15,8 @@ from urllib.parse import quote
 RAIZ = Path(__file__).parent
 SITE = "https://www.drmarcioleite.com.br"
 WA_NUM = "5527998310528"
-ATUALIZADO = "2026-12-08"
-ATUALIZADO_BR = "08/12/2026"
+ATUALIZADO = "2026-12-17"
+ATUALIZADO_BR = "17/12/2026"
 
 ENDERECO_LINHA1 = "Edifício WB Centro Médico – 2º Andar"
 ENDERECO_LINHA2 = "Rua Cassiano Castelo, 396, Centro"
@@ -467,6 +467,188 @@ ARTIGOS = {
             ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
             ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono.", "/exames/mapa-24-horas"),
             ("Quem tem pressão alta pode fazer musculação?", "Entenda como o treino de força ajuda a baixar a pressão por horas.", "/blog/pressao-alta-pode-fazer-musculacao"),
+        ],
+    },
+    "historico-familiar-de-infarto": {
+        "categoria": "Prevenção Cardiovascular",
+        "publicado": "2026-12-15",
+        "publicado_br": "15/12/2026",
+        "fonte": "Visseren FLJ et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. Eur Heart J. 2021;42:3227–3337; Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (SBC, 2025)",
+        "nome": "Histórico familiar de infarto",
+        "resumo": "Entenda o que conta como histórico familiar precoce de infarto, por que a história da mãe também pesa e como antecipamos a prevenção caso a caso.",
+        "title": "Histórico familiar de infarto: riscos | Dr. Marcio Leite",
+        "description": "Seu pai ou mãe infartou cedo? Saiba o que conta como histórico familiar precoce e como avaliar seu risco em Colatina-ES. Agende no WhatsApp.",
+        "h1": "Seu pai infartou cedo? O que muda na sua prevenção",
+        "lead": "Quando um familiar próximo infarta cedo, é comum fazer as contas e se perguntar o que isso significa para a própria saúde. A genética entra na avaliação do risco cardiovascular — mas você herda o risco, não o destino.",
+        "secoes": [
+            {
+                "titulo": "O que a cardiologia considera infarto “cedo” na família",
+                "paragrafos": [
+                    "Pelas diretrizes europeia de prevenção (ESC, 2021) e brasileira de dislipidemias (SBC, 2025), o histórico familiar de doença cardiovascular precoce considera parentes de 1º grau:",
+                ],
+                "lista": [
+                    "<strong>Pai ou irmão:</strong> infarto, AVC ou morte súbita antes dos <strong>55 anos</strong>.",
+                    "<strong>Mãe ou irmã:</strong> infarto, AVC ou morte súbita antes dos <strong>65 anos</strong>.",
+                ],
+            },
+            {
+                "titulo": "A história da sua mãe também conta",
+                "paragrafos": [
+                    "Muita gente lembra apenas do histórico do pai ou dos homens da família. Na prática médica, infarto, AVC ou morte súbita na mãe ou nas irmãs entram na estimativa de risco com a mesma importância.",
+                    "Na primeira consulta, três informações ajudam muito a montar esse mapa: <strong>quem teve</strong>, <strong>com que idade</strong> e <strong>do quê</strong>.",
+                ],
+            },
+            {
+                "titulo": "O que muda na avaliação no consultório",
+                "paragrafos": [
+                    "Quando alguém em Colatina ou na região Noroeste do ES me conta que tem histórico familiar precoce, eu antecipo a conversa sobre prevenção e olho com mais atenção para os fatores de risco que podemos controlar:",
+                ],
+                "lista": [
+                    "<strong>Fatores modificáveis:</strong> <a href=\"/blog/pressao-14-por-9-e-alta\">pressão arterial</a>, colesterol, glicose, cigarro, peso e rotina de atividade física.",
+                    "<strong>Ponto de partida:</strong> consulta clínica detalhada e <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a> para estimar o risco cardiovascular global.",
+                    "<strong>Exames complementares caso a caso:</strong> quando indicados conforme a idade, os sintomas e os fatores de risco encontrados, exames como <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a>, <a href=\"/exames/teste-ergometrico\">teste ergométrico</a> ou <a href=\"/exames/ecocardiograma\">ecocardiograma</a> podem complementar a investigação.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "Histórico na família não é sentença. Não dá para mudar a genética, mas dá para cuidar cedo dos fatores de risco e minimizar o risco ao longo da vida.",
+            "Se você tem história de infarto, AVC ou morte súbita precoce na família, traga essas informações para a consulta com um <a href=\"/\">cardiologista em Colatina</a>. Cada plano de prevenção é definido de forma individualizada.",
+        ],
+        "faq": [
+            ("Se meu pai infartou depois dos 70 anos, isso conta como histórico familiar precoce?", "Pelas diretrizes da ESC e da SBC, considera-se precoce quando ocorre em pai ou irmão antes dos 55 anos, ou em mãe ou irmã antes dos 65 anos. Ainda assim, vale sempre mencionar qualquer evento cardiovascular na família durante a consulta."),
+            ("Histórico de infarto na mãe ou nas irmãs tem o mesmo peso?", "Sim. Eventos cardiovasculares precoces em parentes de 1º grau do sexo feminino (mãe ou irmãs antes dos 65 anos) entram na avaliação do risco cardiovascular tanto quanto os do lado paterno."),
+            ("Quem tem histórico familiar precisa fazer exames complexos logo de início?", "Não necessariamente. O ponto de partida é a consulta médica com avaliação dos fatores de risco (pressão, colesterol, glicose, hábitos) e eletrocardiograma. A necessidade de outros exames é decidida caso a caso."),
+        ],
+        "relacionados": [
+            ("Eletrocardiograma (ECG)", "Registro rápido da atividade elétrica do coração feito na própria consulta.", "/exames/eletrocardiograma"),
+            ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
+            ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono em Colatina-ES.", "/exames/mapa-24-horas"),
+            ("Diabetes e infarto silencioso", "Entenda por que quem tem diabetes pode infartar sem dor no peito.", "/blog/diabetes-e-infarto-silencioso"),
+        ],
+    },
+    "quantos-passos-por-dia-coracao": {
+        "categoria": "Cardiologia e Exercício",
+        "publicado": "2026-12-15",
+        "publicado_br": "15/12/2026",
+        "fonte": "Ding D et al. Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. Lancet Public Health. 2025;10(8):e668–e681; Lee IM et al. JAMA Intern Med. 2019;179(8):1105–1112",
+        "nome": "Você não precisa de 10 mil passos",
+        "resumo": "Descubra de onde veio a meta dos 10 mil passos, o que mostra uma análise de 57 estudos sobre 7 mil passos por dia e como evoluir com segurança.",
+        "title": "Quantos passos por dia fazem bem? | Dr. Marcio Leite",
+        "description": "Você não precisa de 10 mil passos: análise de 57 estudos mostra grande ganho com 7 mil passos. Avalie seu coração em Colatina-ES pelo WhatsApp.",
+        "h1": "Você não precisa de 10 mil passos por dia para cuidar do coração",
+        "lead": "Muita gente desanima ao ver no relógio que não chegou aos famosos 10 mil passos. A boa notícia é que esse número não nasceu da medicina — e estudos atuais mostram que metas mais realistas já trazem grande benefício para a saúde cardiovascular.",
+        "secoes": [
+            {
+                "titulo": "De onde veio a história dos 10 mil passos",
+                "paragrafos": [
+                    "A meta de 10 mil passos surgiu de uma ação de marketing no Japão, em 1965, para promover um contador de passos chamado “medidor de 10 mil passos” (<em>Manpo-kei</em>). Não era resultado de uma pesquisa clínica (Lee IM et al., <em>JAMA Internal Medicine</em>, 2019).",
+                ],
+            },
+            {
+                "titulo": "O que uma análise de 57 estudos mostra hoje",
+                "paragrafos": [
+                    "Em 2025, uma grande revisão com metanálise de <strong>57 estudos</strong> publicada no <em>Lancet Public Health</em> (Ding D et al., 2025) avaliou a relação entre passos diários e desfechos de saúde em adultos:",
+                ],
+                "lista": [
+                    "<strong>7 mil passos por dia:</strong> se associaram a <strong>47% menos risco de morte</strong> por todas as causas em comparação com quem dava cerca de 2 mil passos por dia.",
+                    "<strong>Saúde do coração:</strong> 7 mil passos se associaram a <strong>25% menos doença cardiovascular</strong> em relação a 2 mil passos.",
+                    "<strong>E com 10 mil passos?</strong> O benefício observado foi quase o mesmo — depois dos 7 mil passos, o ganho adicional passa a ser menor.",
+                    "<strong>Para quem anda pouco, cada mil conta:</strong> sair de 2 mil para <strong>4 mil passos por dia</strong> já se associou a um ganho importante de saúde.",
+                ],
+            },
+            {
+                "titulo": "Como eu oriento usar o contador de passos no consultório",
+                "paragrafos": [
+                    "No acompanhamento de pacientes em Colatina e no Noroeste do ES, o relógio funciona melhor como aliado da constância do que como fonte de cobrança:",
+                ],
+                "lista": [
+                    "<strong>Olhe a média da semana:</strong> um dia corrido ou chuvoso não apaga o esforço dos outros dias.",
+                    "<strong>Suba aos poucos:</strong> aumentar a média gradualmente é mais sustentável e seguro do que tentar dobrar os passos de uma semana para outra.",
+                    "<strong>Avaliação antes de intensificar:</strong> quem já tem doença cardíaca, fatores de risco ou quer evoluir para treinos mais intensos deve passar por avaliação em <a href=\"/consultas/cardiologia-do-exercicio\">cardiologia do exercício</a>, com <a href=\"/exames/eletrocardiograma\">ECG</a> e exames complementares (como o <a href=\"/exames/teste-ergometrico\">teste ergométrico</a>) definidos caso a caso.",
+                ],
+            },
+            {
+                "titulo": "Exercício com supervisão em Colatina",
+                "paragrafos": [
+                    "Prefere começar ou evoluir com acompanhamento profissional? Na <a href=\"https://www.inpulsecolatina.com.br/programas/reabilitacao-cardiovascular/\" target=\"_blank\" rel=\"noopener\">InPulse — Clínica de Exercício e Reabilitação Cardiopulmonar</a> (no 2º andar do Edifício WB Centro Médico, no mesmo endereço do consultório), o exercício é orientado conforme a sua avaliação cardiológica.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "O melhor número de passos é aquele que você consegue manter toda semana e evoluir aos poucos. Para quem hoje está sedentário, sair de 2 mil para 4 mil passos já representa uma mudança muito relevante.",
+            "Se você quer iniciar caminhadas ou intensificar seus treinos com segurança, agende uma consulta com <a href=\"/\">cardiologista em Colatina</a>. A orientação é sempre individualizada.",
+        ],
+        "faq": [
+            ("Quantos passos por dia são suficientes para a saúde do coração?", "Em uma revisão de 57 estudos publicada no Lancet Public Health em 2025, cerca de 7 mil passos por dia se associaram a 25% menos doença cardiovascular e 47% menos risco de morte em comparação com 2 mil passos, com benefício muito próximo ao de 10 mil passos."),
+            ("Se eu só consigo fazer 4 mil passos por dia, já vale a pena?", "Sim. A mesma análise mostrou que sair de 2 mil para 4 mil passos já se associou a ganhos importantes de saúde. O mais importante é manter regularidade e aumentar gradualmente."),
+            ("Preciso fazer teste ergométrico antes de começar a caminhar?", "A necessidade de exames é sempre definida caso a caso. Pessoas com doença cardíaca conhecida, sintomas aos esforços ou que pretendem iniciar exercícios mais intensos se beneficiam de uma avaliação cardiológica prévia."),
+        ],
+        "relacionados": [
+            ("Cardiologia do Exercício", "Avaliação antes de treinar e prescrição segura de exercício em Colatina-ES.", "/consultas/cardiologia-do-exercicio"),
+            ("Teste Ergométrico", "Avaliação do coração e da pressão arterial durante o esforço na esteira.", "/exames/teste-ergometrico"),
+            ("O que o relógio sabe sobre o coração", "Veja onde o smartwatch ajuda no ritmo cardíaco e quais são os seus limites.", "/blog/relogio-inteligente-e-coracao"),
+            ("Quem tem pressão alta pode fazer musculação?", "Entenda como combinar aeróbico e treino de força com segurança.", "/blog/pressao-alta-pode-fazer-musculacao"),
+        ],
+    },
+    "pressao-alta-na-gravidez-e-coracao": {
+        "categoria": "Coração da Mulher",
+        "publicado": "2026-12-17",
+        "publicado_br": "17/12/2026",
+        "fonte": "Stuart JJ et al. Ann Intern Med. 2018;169(4):224–232; Brandão AA et al. Diretriz Brasileira de Hipertensão Arterial 2025 (Arq Bras Cardiol. 2025;122(9):e20250624); Parikh NI et al. AHA Scientific Statement (Circulation. 2021;143(18):e902–e916)",
+        "nome": "Pressão alta na gravidez e o coração",
+        "resumo": "Teve pressão alta ou pré-eclâmpsia na gravidez e depois passou? Entenda por que essa história segue importante para o coração e como acompanhamos.",
+        "title": "Pressão alta na gravidez e o coração | Dr. Marcio Leite",
+        "description": "Teve pressão alta ou pré-eclâmpsia na gravidez? Saiba por que acompanhar o coração ao longo da vida em Colatina-ES. Agende pelo WhatsApp.",
+        "h1": "Teve pressão alta na gravidez? Por que essa história ainda importa",
+        "lead": "“Foi só na gravidez. Depois passou.” Ouço essa frase quase toda semana no meu consultório em Colatina-ES. Mesmo quando a pressão volta ao normal após o parto, essa história continua sendo uma informação valiosa para cuidar do seu coração ao longo da vida.",
+        "secoes": [
+            {
+                "titulo": "A pressão passou depois do parto — mas pode voltar",
+                "paragrafos": [
+                    "Em muitas mulheres, a pressão sobe durante a gestação — seja como hipertensão gestacional ou pré-eclâmpsia (quando a elevação da pressão vem acompanhada de outros sinais de sobrecarga no organismo) — e volta ao normal depois que o bebê nasce.",
+                    "Ainda assim, esse episódio funciona como um sinal precoce. Em um estudo observacional com mais de 58 mil mulheres (Stuart JJ et al., <em>Ann Intern Med</em>, 2018), a hipertensão crônica foi <strong>mais que duas vezes mais frequente</strong> em quem teve pressão alta na primeira gestação.",
+                    "Isso <strong>não quer dizer que você vai adoecer</strong>. Quer dizer que vale acompanhar a pressão e a saúde cardiovascular de perto por muitos anos, mesmo se sentindo bem — recomendação reforçada pela Diretriz Brasileira de Hipertensão Arterial de 2025.",
+                ],
+            },
+            {
+                "titulo": "O que eu pergunto na consulta, mesmo décadas depois",
+                "paragrafos": [
+                    "No acompanhamento de mulheres em Colatina e na região Noroeste do ES, eu pergunto sobre as gestações mesmo 10, 20 ou 30 anos depois do parto. Alguns detalhes fazem diferença na avaliação:",
+                ],
+                "lista": [
+                    "<strong>Se a pressão subiu em mais de uma gestação:</strong> a repetição em outra gravidez se associou a risco ainda maior de hipertensão ao longo da vida (Stuart JJ et al., 2018).",
+                    "<strong>Se o bebê nasceu antes da hora:</strong> o parto prematuro também se associa a maior risco cardiovascular futuro da mulher (Posicionamento da AHA, Parikh NI et al., 2021).",
+                    "<strong>Cartão de pré-natal:</strong> se você ainda guarda o cartão de pré-natal, vale trazer na consulta. Se não tiver mais, o que você lembra já ajuda bastante.",
+                ],
+            },
+            {
+                "titulo": "Como avaliamos o risco — sem olhar a gravidez isolada",
+                "paragrafos": [
+                    "Eu não olho a história da gestação isoladamente. Na consulta, juntamos essa informação com a <a href=\"/blog/pressao-14-por-9-e-alta\">pressão arterial</a> de hoje, o colesterol, o diabetes, o cigarro e o <a href=\"/blog/historico-familiar-de-infarto\">histórico familiar</a>. É o conjunto que orienta o acompanhamento.",
+                    "O ponto de partida é sempre a <strong>consulta médica detalhada</strong> acompanhada do <a href=\"/exames/eletrocardiograma\">eletrocardiograma (ECG)</a>. Exames complementares — como o <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a> para avaliar o comportamento da pressão durante o dia e o sono, ou o <a href=\"/exames/ecocardiograma\">ecocardiograma</a> — são indicados <strong>caso a caso</strong>.",
+                ],
+            },
+            {
+                "titulo": "Está grávida ou teve bebê há pouco tempo?",
+                "paragrafos": [
+                    "<strong>Atenção:</strong> durante a gestação e também no pós-parto, pressão alta acompanhada de dor de cabeça forte, vista embaçada, dor no alto da barriga ou falta de ar exige <strong>atendimento médico imediato</strong> no pronto-socorro ou maternidade.",
+                ],
+            },
+        ],
+        "nota_medico": [
+            "A gravidez passou, mas essa história ainda conta. Compartilhar esse antecedente com o cardiologista não é motivo de susto — é uma forma inteligente de acompanhar a pressão de perto e agir cedo, se precisar.",
+            "Se você teve pressão alta ou pré-eclâmpsia em alguma gestação, agende uma avaliação com <a href=\"/\">cardiologista em Colatina</a>. Realizamos consulta e exames como <a href=\"/exames/mapa-24-horas\">MAPA 24 horas</a>, <a href=\"/exames/eletrocardiograma\">ECG</a> e <a href=\"/exames/ecocardiograma\">ecocardiograma</a> no mesmo endereço.",
+        ],
+        "faq": [
+            ("Se minha pressão voltou ao normal depois do parto, ainda preciso acompanhar?", "Sim. A Diretriz Brasileira de Hipertensão Arterial de 2025 recomenda acompanhamento de longo prazo para toda mulher que teve hipertensão na gestação, mesmo quando ela se sente bem."),
+            ("Ter tido pressão alta na gravidez significa que vou ficar hipertensa?", "Não é uma certeza. Em um estudo com mais de 58 mil mulheres, a hipertensão crônica foi mais que duas vezes mais frequente nesse grupo — por isso, o histórico entra junto com outros fatores de risco para orientar a prevenção."),
+            ("Quais exames são indicados para quem teve pressão alta na gravidez?", "O ponto de partida é a consulta clínica e o eletrocardiograma. Exames complementares, como o MAPA 24 horas ou o ecocardiograma, são definidos caso a caso conforme a pressão atual e o perfil cardiovascular de cada mulher."),
+        ],
+        "relacionados": [
+            ("MAPA 24 horas", "Monitorização da pressão arterial durante o dia e o sono em Colatina-ES.", "/exames/mapa-24-horas"),
+            ("Ecocardiograma", "Ultrassom do coração para avaliar estrutura, válvulas e função cardíaca.", "/exames/ecocardiograma"),
+            ("Pressão 14 por 9 é alta?", "Entenda a classificação da Diretriz Brasileira de Hipertensão de 2025.", "/blog/pressao-14-por-9-e-alta"),
+            ("Histórico familiar de infarto", "Saiba o que conta como histórico precoce e como antecipar a prevenção.", "/blog/historico-familiar-de-infarto"),
         ],
     },
 }
